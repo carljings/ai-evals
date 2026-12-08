@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import raw from '../../data/atlas.json';
+import type { Atlas } from '../../data/types';
+const atlas = raw as Atlas;
+const tags = [...new Set(atlas.updates.flatMap((item) => item.tags))].slice(0, 14);
+---
+<BaseLayout title="最新模型动态" description="截至 2026-08-28 的官方新模型发布、版本、价格、权重与选型动态。">
+  <header class="intro"><h1>最新模型动态</h1><p>只记录厂商官方发布页、模型卡、API 文档和价格页能确认的变化。厂商 benchmark 属于自报，不能替代独立榜单或项目 POC。</p><form role="search" class="update-search"><label for="update-q">搜索模型、厂商或能力</label><input id="update-q" type="search" placeholder="例如：GLM-5.3、Qwen3.8、DeepSeek" /></form></header>
+  <nav class="tag-filter" aria-label="动态标签筛选"><button type="button" aria-pressed="true" data-tag="">全部</button>{tags.map((tag) => <button type="button" aria-pressed="false" data-tag={tag}>{tag}</button>)}</nav>
+  <p class="summary" aria-live="polite" data-summary>{atlas.updates.length} 条官方动态</p>
+  <section class="update-list">{atlas.updates.map((item) => <article data-update data-search={`${item.name} ${item.vendor} ${item.status} ${item.tags.join(' ')} ${item.summary}`} data-tags={item.tags.join(' ')}><div><time datetime={item.date}>{item.date}</time><span>{item.vendor}</span></div><h2><a href={`/updates/${item.slug}/`}>{item.name}</a></h2><p>{item.summary}</p><dl><div><dt>状态</dt><dd>{item.status}</dd></div><div><dt>关键规格</dt><dd>{item.specs}</dd></div><div><dt>选型提示</dt><dd>{item.selection}</dd></div></dl><footer>{item.tags.map((tag) => <small>{tag}</small>)}<a href={item.sources[0].url} target="_blank" rel="noopener noreferrer">官方来源</a></footer></article>)}</section>
+  <section class="empty" hidden data-empty><h2>没有匹配的动态</h2><p>换一个型号、厂商或能力关键词。</p></section>
+</BaseLayout>
+<script>
+  const input = document.querySelector<HTMLInputElement>('#update-q');
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-tag]')];
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-update]')];
+  const summary = document.querySelector<HTMLElement>('[data-summary]');
+  const empty = document.querySelector<HTMLElement>('[data-empty]');
+  let tag = '';
+  const apply = () => { const q=(input?.value||'').trim().toLocaleLowerCase(); let count=0; cards.forEach((card)=>{const show=(card.dataset.search||'').toLocaleLowerCase().includes(q)&&(!tag||(card.dataset.tags||'').split(' ').includes(tag));card.hidden=!show;if(show)count++;});buttons.forEach((button)=>button.setAttribute('aria-pressed',String((button.dataset.tag||'')===tag)));if(summary)summary.textContent=`${count} 条官方动态`;if(empty)empty.hidden=count!==0; };
+  input?.addEventListener('input',apply); buttons.forEach((button)=>button.addEventListener('click',()=>{tag=button.dataset.tag||'';apply();}));
+</script>
+<style>
+  .intro{padding:62px 0 30px;max-width:850px}.intro>p{font-size:17px;color:var(--muted);max-width:760px}.update-search{margin-top:24px}.update-search label{display:block;font:700 12px var(--mono);margin-bottom:7px}.update-search input{width:min(100%,680px);padding:12px 14px;border:1px solid var(--ink);border-radius:10px;background:var(--panel);color:var(--ink);font:16px var(--sans)}.tag-filter{display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.tag-filter button{padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);cursor:pointer}.tag-filter button[aria-pressed="true"]{background:var(--green);color:var(--panel);border-color:var(--green)}.summary{font:12px var(--mono);color:var(--muted);margin:16px 0}.update-list{display:grid;gap:18px}.update-list article{padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.update-list article>div{display:flex;justify-content:space-between;gap:16px;font:12px var(--mono);color:var(--muted)}.update-list time{color:var(--orange)}.update-list h2{font-size:1.7rem;margin:10px 0}.update-list h2 a{color:var(--ink)}.update-list>article>p{color:var(--muted)}.update-list dl{display:grid;grid-template-columns:1fr 1.5fr 1.5fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:20px 0}.update-list dl div{background:var(--paper);padding:12px}.update-list dt{font:11px var(--mono);color:var(--muted)}.update-list dd{margin:5px 0 0;font-size:13px}.update-list footer{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.update-list footer small{padding:3px 7px;border:1px solid var(--line);border-radius:999px;font:10px var(--mono)}.update-list footer a{margin-left:auto;font-weight:700;font-size:12px}.empty{padding:30px;background:var(--orange-soft)}@media(max-width:700px){.update-list dl{grid-template-columns:1fr}.update-list footer a{width:100%;margin-top:8px}}
+</style>

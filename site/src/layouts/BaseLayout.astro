@@ -1,0 +1,38 @@
+---
+import Header from '../components/Header.astro';
+interface Props { title: string; description?: string }
+const { title, description = 'AI 评测地图：可审计的榜单、方法与选型参考。' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const pageTitle = `${title} | AI Eval Atlas`;
+const structuredData = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'AI Eval Atlas', alternateName: 'AI 评测地图', url: Astro.site, inLanguage: 'zh-CN', description };
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} /><meta name="color-scheme" content="light dark" /><meta name="theme-color" content="#143e31" />
+    <meta property="og:type" content="website" /><meta property="og:locale" content="zh_CN" /><meta property="og:title" content={pageTitle} /><meta property="og:description" content={description} /><meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" /><meta name="twitter:title" content={pageTitle} /><meta name="twitter:description" content={description} />
+    <link rel="canonical" href={canonical} /><title>{pageTitle}</title>
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData)}></script>
+    <script is:inline>document.documentElement.dataset.theme=localStorage.getItem('atlas-theme')||((window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');</script>
+  </head>
+  <body>
+    <!--
+    THESIS: Evidence is identified before it is ranked; this surface refuses the universal-winner dashboard.
+    OWN-WORLD: Field-guide paper, deep ink green, signal orange, cool black, sparse rules, and compact ledger tables.
+    STORY: Find the right evaluation, understand its metric and limits, inspect its dated results, then enter a project POC.
+    FIRST VIEWPORT: A left-aligned evidence question and search occupy the main field; a rotated audit note records scope and date.
+    FORM: Technical field guide, grounded candidate 6, seed key 6836fbb1.
+    FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+    -->
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <div class="ledger-shell"><Header /><main id="main"><slot /></main><footer><span>AI Eval Atlas</span><span>资料快照 2026-08-28</span><span>证据先于排名</span></footer></div>
+  </body>
+</html>
+<style is:global>
+  :root{--paper:#f8f8f2;--panel:#fffef9;--ink:#101b17;--muted:#5a655f;--line:#ccd3c9;--green:#143e31;--green-soft:#e1ebe2;--orange:#b84a19;--orange-soft:#fff0e8;--black:#151816;--focus:#d85b22;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--sans:"Noto Sans SC","PingFang SC",system-ui,sans-serif;color-scheme:light}
+  :root[data-theme="dark"]{--paper:#111614;--panel:#19201c;--ink:#edf1e9;--muted:#b3bdb4;--line:#3c4940;--green:#9fc8b0;--green-soft:#203a2f;--orange:#ff8a55;--orange-soft:#382318;--black:#080a09;color-scheme:dark}
+  *{box-sizing:border-box} html{scroll-behavior:smooth;scrollbar-color:var(--green) var(--green-soft)} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);text-rendering:optimizeLegibility}::selection{background:var(--orange);color:var(--panel)}input,textarea,[contenteditable="true"]{caret-color:var(--orange)}*::-webkit-scrollbar{width:11px;height:11px}*::-webkit-scrollbar-track{background:var(--green-soft)}*::-webkit-scrollbar-thumb{background:var(--green);border:3px solid var(--green-soft);border-radius:999px}.ledger-shell{min-height:100dvh;background-image:linear-gradient(to right,transparent 0,transparent 63px,color-mix(in srgb,var(--line) 34%,transparent) 64px),linear-gradient(to bottom,transparent 0,transparent 31px,color-mix(in srgb,var(--line) 18%,transparent) 32px);background-size:64px 100%,100% 32px}main{max-width:1240px;margin:0 auto;padding:0 24px 72px}.site-header{max-width:1240px;margin:0 auto;min-height:76px;padding:12px 24px;border-bottom:1px solid var(--line);display:flex;gap:22px;align-items:center;justify-content:space-between}.brand{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px;font-weight:750;letter-spacing:-.03em}.brand small{display:block;font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--muted)}.brand-mark{font:700 13px/34px var(--mono);text-align:center;letter-spacing:-.12em;width:34px;height:34px;color:var(--panel);background:var(--green);border-radius:50%}nav{display:flex;gap:16px;align-items:center}nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 0;border-bottom:2px solid transparent}nav a:hover,nav a[aria-current="page"]{color:var(--ink);border-color:var(--orange)}.theme-toggle{display:flex;gap:6px;align-items:center;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 12px var(--sans);border-radius:8px;padding:7px 10px;cursor:pointer}.theme-toggle:hover{border-color:var(--orange)}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}.skip-link{position:fixed;z-index:3;top:8px;left:8px;transform:translateY(-150%);background:var(--black);color:#f7f8f4;padding:8px 12px}.skip-link:focus{transform:translateY(0)}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}footer{max-width:1240px;margin:auto;border-top:1px solid var(--line);padding:24px;display:flex;justify-content:space-between;gap:12px;font:12px var(--mono);color:var(--muted)}h1,h2,h3{line-height:1.15;letter-spacing:-.035em}h1{font-size:clamp(2.25rem,5.5vw,4.7rem);margin:0}h2{font-size:clamp(1.55rem,3vw,2.45rem);margin:0 0 14px}h3{font-size:1.08rem}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 12px 32px color-mix(in srgb,var(--black) 10%,transparent)}.meta{font:12px/1.5 var(--mono);color:var(--muted)}.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}@media (max-width:760px){.site-header{padding:10px 16px;flex-wrap:wrap;gap:10px}.site-header nav{order:3;width:100%;overflow:auto;gap:15px;padding-bottom:4px}.theme-label{display:none}main{padding:0 16px 48px}footer{padding:16px;flex-wrap:wrap}.ledger-shell{background-size:48px 100%,100% 32px}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>

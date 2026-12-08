@@ -1,0 +1,10 @@
+---
+import ThemeToggle from './ThemeToggle.astro';
+const current = Astro.url.pathname;
+const nav = [['/leaderboards/', '排行榜'], ['/updates/', '模型动态'], ['/models/', '专项模型'], ['/guide/', '读榜指南'], ['/choose/', '选模型'], ['/deployment/', '部署方案'], ['/methodology/', '方法论'], ['/sources/', '来源'], ['/about/', '关于']];
+---
+<header class="site-header">
+  <a class="brand" href="/" aria-label="AI Eval Atlas 首页"><span class="brand-mark">AE</span><span>AI Eval Atlas<small>评测地图</small></span></a>
+  <nav aria-label="主导航">{nav.map(([href, label]) => <a href={href} aria-current={current === href || (href === '/leaderboards/' && current.startsWith('/leaderboards/')) || (href === '/updates/' && current.startsWith('/updates/')) || (href === '/models/' && current.startsWith('/models/')) || (href === '/deployment/' && current.startsWith('/deployment/')) ? 'page' : undefined}>{label}</a>)}</nav>
+  <ThemeToggle />
+</header>

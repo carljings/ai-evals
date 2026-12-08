@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import raw from '../../data/atlas.json';
+import type { Atlas } from '../../data/types';
+const atlas = raw as Atlas;
+const byCategory = Object.groupBy(atlas.leaderboards, ({ category }) => category);
+---
+<BaseLayout title="官方来源" description="AI 评测地图的官方页面、仓库和公开数据文件索引。">
+ <section class="intro"><h1>来源账本</h1><p>本站只将官方榜单页、维护方仓库、公开数据文件和原始论文作为成绩依据。动态页面均带读取快照。</p><div class="source-stats"><span><b>{atlas.leaderboards.length}</b> 可核验赛道</span><span><b>{atlas.guideLinks.length}</b> 唯一外部来源</span><span><b>{atlas.generatedAt}</b> 统一快照</span></div><form class="source-search" role="search"><label for="source-q">搜索站点、项目或域名</label><input id="source-q" name="q" type="search" placeholder="例如：HELM、github.com、MTEB" /></form></section>
+ {Object.entries(byCategory).map(([category, boards]) => <section class="source-group"><h2>{category}</h2><ul>{(boards ?? []).map((board) => <li><div><strong>{board.title}</strong><span>{board.track}</span></div><div class="meta">{board.snapshot}</div><div class="row-links">{board.sources.map((source) => <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>)}</div></li>)}</ul></section>)}
+ <section class="reference-list"><h2>全部去重外部来源</h2><p data-source-summary>{atlas.guideLinks.length} 个链接</p><div>{atlas.guideLinks.map((link) => <a href={link.url} target="_blank" rel="noopener noreferrer" data-source-link data-search={`${link.title} ${link.domain} ${link.section}`}><strong>{link.title}</strong><small>{link.domain} / {link.section}</small></a>)}</div><p class="no-source" data-no-source hidden>没有匹配的外部来源。</p></section>
+</BaseLayout>
+<script>
+ const input = document.querySelector<HTMLInputElement>('#source-q');
+ const links = [...document.querySelectorAll<HTMLElement>('[data-source-link]')];
+ const summary = document.querySelector<HTMLElement>('[data-source-summary]');
+ const empty = document.querySelector<HTMLElement>('[data-no-source]');
+ const apply = () => { const q = (input?.value || '').trim().toLocaleLowerCase(); let count = 0; links.forEach((link) => { const show = (link.dataset.search || '').toLocaleLowerCase().includes(q); link.hidden = !show; if (show) count++; }); if (summary) summary.textContent = `${count} 个链接`; if (empty) empty.hidden = count !== 0; };
+ input?.addEventListener('input', apply);
+</script>
+<style>
+ .intro{padding:68px 0 36px;max-width:850px}.intro>p{color:var(--muted);font-size:18px}.source-stats{display:flex;gap:22px;flex-wrap:wrap;margin-top:26px;font:12px var(--mono);color:var(--muted)}.source-stats b{display:block;color:var(--orange);font-size:16px}.source-search{margin-top:28px}.source-search label{display:block;font:700 12px var(--mono);margin-bottom:7px}.source-search input{width:min(100%,620px);border:1px solid var(--ink);border-radius:10px;padding:12px 14px;background:var(--panel);color:var(--ink);font:16px var(--sans)}.source-group{padding:28px 0;border-top:2px solid var(--ink)}.source-group h2{font-size:1.5rem}.source-group ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}.source-group li{display:grid;grid-template-columns:1fr 220px minmax(150px,240px);gap:16px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}.source-group strong{display:block;font-size:14px}.source-group span{display:block;color:var(--muted);font-size:12px}.row-links{display:flex;flex-direction:column;gap:4px}.source-group a{font:700 12px var(--mono)}.reference-list{margin:50px 0 0;padding:30px;background:var(--green-soft)}.reference-list h2{margin:0}.reference-list>p{color:var(--muted);font:12px var(--mono)}.reference-list>div{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.reference-list a{background:var(--panel);padding:11px 12px;text-decoration:none;color:var(--ink);min-width:0}.reference-list a:hover{background:var(--orange-soft)}.reference-list strong,.reference-list small{display:block}.reference-list strong{font-size:13px;overflow-wrap:anywhere}.reference-list small{color:var(--muted);font:11px var(--mono);margin-top:4px;overflow-wrap:anywhere}.no-source{padding:18px;background:var(--panel)}@media(max-width:720px){.source-group li{grid-template-columns:1fr}.reference-list{padding:20px 0}.reference-list>div{grid-template-columns:1fr}.source-group .meta{font-size:11px}}
+</style>

@@ -1,0 +1,12 @@
+<button class="theme-toggle" type="button" aria-label="切换颜色主题" aria-pressed="false" data-theme-toggle>
+  <span class="theme-icon" aria-hidden="true"></span><span class="theme-label">主题</span>
+</button>
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
+  const root = document.documentElement;
+  const setTheme = (theme: string) => { root.dataset.theme = theme; localStorage.setItem('atlas-theme', theme); button?.setAttribute('aria-pressed', String(theme === 'dark')); };
+  const saved = localStorage.getItem('atlas-theme');
+  setTheme(saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  button?.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+</script>
+<style>.theme-icon{width:13px;height:13px;border:1.5px solid currentColor;border-radius:50%;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}</style>

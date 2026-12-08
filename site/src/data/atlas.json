@@ -1,0 +1,5708 @@
+{
+  "generatedAt": "2026-08-28",
+  "leaderboards": [
+    {
+      "id": "a1",
+      "category": "综合与偏好",
+      "title": "LM Arena Text - Overall",
+      "count": 20,
+      "snapshot": "官方页面日期 2026-08-27；本附录核查于 2026-08-28。",
+      "track": "Text → Overall（默认总榜）。",
+      "metric": "人类偏好 Elo，越高越好；`±` 为官方不确定区间，`Preliminary` 原样保留。",
+      "source": "https://arena.ai/leaderboard/text",
+      "sources": [
+        {
+          "title": "LM Arena Text leaderboard",
+          "url": "https://arena.ai/leaderboard/text"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型（官方标签）",
+        "Elo"
+      ],
+      "rows": [
+        [
+          "1",
+          "Claude Fable 5",
+          "1507±5"
+        ],
+        [
+          "2",
+          "Claude Opus 4.6 (high)",
+          "1505±4"
+        ],
+        [
+          "3",
+          "Claude Opus 4.7 (high)",
+          "1502±4"
+        ],
+        [
+          "4",
+          "Muse Spark 1.2 (xHigh)",
+          "1498±10"
+        ],
+        [
+          "5",
+          "Claude Opus 4.6",
+          "1497±3"
+        ],
+        [
+          "6",
+          "Claude Opus 4.7",
+          "1494±4"
+        ],
+        [
+          "7",
+          "Claude Opus 5 (high)",
+          "1492±5"
+        ],
+        [
+          "8",
+          "Muse Spark 1.1",
+          "1490±5"
+        ],
+        [
+          "9",
+          "Gemini 3.7 Flash (high)",
+          "1490±8，Preliminary"
+        ],
+        [
+          "10",
+          "Kimi K3 Max",
+          "1489±6"
+        ],
+        [
+          "11",
+          "Muse Spark",
+          "1488±6"
+        ],
+        [
+          "12",
+          "Claude Opus 5 (max)",
+          "1488±6"
+        ],
+        [
+          "13",
+          "Gemini 3.1 Pro Preview",
+          "1487±3"
+        ],
+        [
+          "14",
+          "Gemini 3 Pro",
+          "1486±4"
+        ],
+        [
+          "15",
+          "GLM-5.3 Max",
+          "1484±8"
+        ],
+        [
+          "16",
+          "GPT-5.5 (high)",
+          "1482±4"
+        ],
+        [
+          "17",
+          "GPT-5.6 Sol (xhigh)",
+          "1482±5"
+        ],
+        [
+          "18",
+          "Claude Opus 4.8 (high)",
+          "1481±4"
+        ],
+        [
+          "19",
+          "Gemini 3.6 Flash (high)",
+          "1481±5"
+        ],
+        [
+          "20",
+          "Qwen3.8 Max",
+          "1479±6"
+        ]
+      ]
+    },
+    {
+      "id": "a2",
+      "category": "综合与偏好",
+      "title": "Artificial Analysis Intelligence Index",
+      "count": 20,
+      "snapshot": "2026-08-28 动态页面。",
+      "track": "Artificial Analysis Intelligence Index。",
+      "metric": "综合智能指数，越高越好；同分按官方页面顺序。",
+      "source": "https://artificialanalysis.ai/leaderboards/models",
+      "sources": [
+        {
+          "title": "Artificial Analysis Models",
+          "url": "https://artificialanalysis.ai/leaderboards/models"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型",
+        "指数"
+      ],
+      "rows": [
+        [
+          "1",
+          "Claude Opus 5 (max)",
+          "63"
+        ],
+        [
+          "2",
+          "Claude Opus 5 (xhigh)",
+          "63"
+        ],
+        [
+          "3",
+          "Claude Fable 5 (with fallback)",
+          "62"
+        ],
+        [
+          "4",
+          "Claude Opus 5 (high)",
+          "61"
+        ],
+        [
+          "5",
+          "GPT-5.6 Sol (max)",
+          "61"
+        ],
+        [
+          "6",
+          "Grok 4.6 (high)",
+          "61"
+        ],
+        [
+          "7",
+          "Grok 4.6 (xhigh)",
+          "60"
+        ],
+        [
+          "8",
+          "Kimi K3 (max)",
+          "60"
+        ],
+        [
+          "9",
+          "GLM-5.3 (max)",
+          "60"
+        ],
+        [
+          "10",
+          "GPT-5.6 Sol (xhigh)",
+          "59"
+        ],
+        [
+          "11",
+          "Grok 4.6 (medium)",
+          "59"
+        ],
+        [
+          "12",
+          "Claude Opus 5 (medium)",
+          "59"
+        ],
+        [
+          "13",
+          "Qwen3.8 Max",
+          "58"
+        ],
+        [
+          "14",
+          "Qwen3.8 2.4T A95B",
+          "58"
+        ],
+        [
+          "15",
+          "GLM-5.3-Flash",
+          "57"
+        ],
+        [
+          "16",
+          "GPT-5.6 Sol (high)",
+          "57"
+        ],
+        [
+          "17",
+          "Muse Spark 1.2 (xhigh)",
+          "57"
+        ],
+        [
+          "18",
+          "GPT-5.6 Terra (max)",
+          "57"
+        ],
+        [
+          "19",
+          "Gemini 3.7 Flash (high)",
+          "56"
+        ],
+        [
+          "20",
+          "Qwen3.8-Flash-Next",
+          "56"
+        ]
+      ]
+    },
+    {
+      "id": "a3",
+      "category": "综合与偏好",
+      "title": "Vals Index",
+      "count": 20,
+      "snapshot": "2026-08-28 动态页面。",
+      "track": "Vals Index（Finance / Coding / Legal 经济权重聚合）。",
+      "metric": "accuracy / Index，越高越好。",
+      "source": "https://www.vals.ai/benchmarks/vals_index",
+      "sources": [
+        {
+          "title": "Vals Index",
+          "url": "https://www.vals.ai/benchmarks/vals_index"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型",
+        "分数"
+      ],
+      "rows": [
+        [
+          "1",
+          "Claude Opus 5",
+          "67.213%"
+        ],
+        [
+          "2",
+          "Claude Fable 5",
+          "66.036%"
+        ],
+        [
+          "3",
+          "GPT-5.6 Sol",
+          "63.709%"
+        ],
+        [
+          "4",
+          "Claude Opus 4.8",
+          "60.908%"
+        ],
+        [
+          "5",
+          "GPT-5.6 Luna",
+          "59.881%"
+        ],
+        [
+          "6",
+          "Claude Sonnet 5",
+          "59.610%"
+        ],
+        [
+          "7",
+          "GPT-5.6 Terra",
+          "59.588%"
+        ],
+        [
+          "8",
+          "Gemini 3.7 Flash",
+          "59.307%"
+        ],
+        [
+          "9",
+          "Grok 4.6",
+          "59.167%"
+        ],
+        [
+          "10",
+          "Kimi K3",
+          "57.813%"
+        ],
+        [
+          "11",
+          "GPT-5.5",
+          "57.411%"
+        ],
+        [
+          "12",
+          "Muse Spark 1.2",
+          "57.053%"
+        ],
+        [
+          "13",
+          "Claude Opus 4.7",
+          "56.114%"
+        ],
+        [
+          "14",
+          "Gemini 3.6 Flash",
+          "55.354%"
+        ],
+        [
+          "15",
+          "Muse Spark 1.1",
+          "54.754%"
+        ],
+        [
+          "16",
+          "DeepSeek V4 Flash 0731",
+          "53.568%"
+        ],
+        [
+          "17",
+          "GLM-5.2",
+          "53.122%"
+        ],
+        [
+          "18",
+          "Gemini 3.5 Flash",
+          "53.079%"
+        ],
+        [
+          "19",
+          "DeepSeek V4 Pro 0813",
+          "52.368%"
+        ],
+        [
+          "20",
+          "Qwen3.8 Max",
+          "51.844%"
+        ]
+      ]
+    },
+    {
+      "id": "a4",
+      "category": "综合与偏好",
+      "title": "EQ-Bench 4",
+      "count": 20,
+      "snapshot": "官方数据文件生成于 2026-07-26T01:26:10+00:00；本附录读取于 2026-08-28。",
+      "track": "EQ-Bench 4。",
+      "metric": "ranked Elo，越高越好。",
+      "source": "https://eqbench.com/",
+      "sources": [
+        {
+          "title": "EQ-Bench",
+          "url": "https://eqbench.com/"
+        },
+        {
+          "title": "EQ-Bench 4 官方数据文件",
+          "url": "https://eqbench.com/eqbench4/eqbench4_data.js?v=20260725-neighbours"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型",
+        "Elo"
+      ],
+      "rows": [
+        [
+          "1",
+          "Claude Opus 5",
+          "1385.0"
+        ],
+        [
+          "2",
+          "Claude Fable 5",
+          "1340.4"
+        ],
+        [
+          "3",
+          "Kimi K3",
+          "1339.3"
+        ],
+        [
+          "4",
+          "GPT-5.5",
+          "1314.8"
+        ],
+        [
+          "5",
+          "Claude Opus 4.7",
+          "1311.3"
+        ],
+        [
+          "6",
+          "Claude Opus 4.8",
+          "1281.4"
+        ],
+        [
+          "7",
+          "GPT-5.4",
+          "1271.8"
+        ],
+        [
+          "8",
+          "Muse Spark 1.1",
+          "1260.4"
+        ],
+        [
+          "9",
+          "GPT-5.6 Sol",
+          "1250.3"
+        ],
+        [
+          "10",
+          "Claude Sonnet 5",
+          "1236.0"
+        ],
+        [
+          "11",
+          "GPT-5.6 Terra",
+          "1234.0"
+        ],
+        [
+          "12",
+          "Inkling",
+          "1225.8"
+        ],
+        [
+          "13",
+          "Claude Opus 4.6",
+          "1222.7"
+        ],
+        [
+          "14",
+          "GLM-5.2",
+          "1221.9"
+        ],
+        [
+          "15",
+          "MiMo V2.5 Pro",
+          "1208.3"
+        ],
+        [
+          "16",
+          "Claude Sonnet 4.6",
+          "1206.5"
+        ],
+        [
+          "17",
+          "Kimi K2.6",
+          "1201.6"
+        ],
+        [
+          "18",
+          "DeepSeek V4 Pro",
+          "1165.7"
+        ],
+        [
+          "19",
+          "GPT-5.6 Luna",
+          "1156.3"
+        ],
+        [
+          "20",
+          "MiniMax M3",
+          "1149.7"
+        ]
+      ]
+    },
+    {
+      "id": "b1",
+      "category": "代码与工程",
+      "title": "SWE-bench Verified",
+      "count": 20,
+      "snapshot": "2026-08-28。",
+      "track": "SWE-bench Verified 默认数组，500 个经人工筛选的 Python issue。",
+      "metric": "Resolved，越高越好；同分保留官方数据顺序。",
+      "source": "https://github.com/SWE-bench/swe-bench.github.io/blob/master/data/leaderboards.json",
+      "sources": [
+        {
+          "title": "SWE-bench 官方 leaderboard 数据",
+          "url": "https://github.com/SWE-bench/swe-bench.github.io/blob/master/data/leaderboards.json"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / Agent / 脚手架（官方全名）",
+        "Resolved %",
+        "推理强度",
+        "提交日期"
+      ],
+      "rows": [
+        [
+          "1",
+          "live-SWE-agent + Claude 4.5 Opus medium (20251101)",
+          "79.2",
+          "medium",
+          "2025-12-15"
+        ],
+        [
+          "2",
+          "Sonar Foundation Agent + Claude 4.5 Opus",
+          "79.2",
+          "-",
+          "2025-12-05"
+        ],
+        [
+          "3",
+          "TRAE + Doubao-Seed-Code",
+          "78.8",
+          "-",
+          "2025-09-28"
+        ],
+        [
+          "4",
+          "live-SWE-agent + Gemini 3 Pro Preview (2025-11-18)",
+          "77.4",
+          "-",
+          "2025-11-20"
+        ],
+        [
+          "5",
+          "Atlassian Rovo Dev (2025-09-02)",
+          "76.8",
+          "-",
+          "2025-09-02"
+        ],
+        [
+          "6",
+          "EPAM AI/Run Developer Agent v20250719 + Claude 4 Sonnet",
+          "76.8",
+          "-",
+          "2025-08-04"
+        ],
+        [
+          "7",
+          "mini-SWE-agent + Claude 4.5 Opus (high)",
+          "76.8",
+          "high",
+          "2026-02-17"
+        ],
+        [
+          "8",
+          "ACoder",
+          "76.4",
+          "-",
+          "2025-08-19"
+        ],
+        [
+          "9",
+          "mini-SWE-agent + Gemini 3 Flash (high)",
+          "75.8",
+          "high",
+          "2026-02-17"
+        ],
+        [
+          "10",
+          "mini-SWE-agent + MiniMax M2.5 (high)",
+          "75.8",
+          "high",
+          "2026-02-17"
+        ],
+        [
+          "11",
+          "Warp",
+          "75.6",
+          "-",
+          "2025-09-01"
+        ],
+        [
+          "12",
+          "mini-SWE-agent + Claude 4.6 Opus",
+          "75.6",
+          "-",
+          "2026-02-17"
+        ],
+        [
+          "13",
+          "TRAE + Claude Sonnet 4 + Opus 4 + Sonnet 3.7 + Gemini 2.5 Pro",
+          "75.2",
+          "-",
+          "2025-06-12"
+        ],
+        [
+          "14",
+          "Harness AI",
+          "74.8",
+          "-",
+          "2025-07-31"
+        ],
+        [
+          "15",
+          "Sonar Foundation Agent + Claude 4.5 Sonnet",
+          "74.8",
+          "-",
+          "2025-11-03"
+        ],
+        [
+          "16",
+          "Lingxi-v1.5_claude-4-sonnet-20250514",
+          "74.6",
+          "-",
+          "2025-07-20"
+        ],
+        [
+          "17",
+          "JoyCode + Claude 4 Sonnet + GPT-4.1",
+          "74.6",
+          "-",
+          "2025-09-15"
+        ],
+        [
+          "18",
+          "Refact.ai Agent + Claude 4 Sonnet + o4-mini",
+          "74.4",
+          "-",
+          "2025-06-03"
+        ],
+        [
+          "19",
+          "Prometheus-v1.2.1 + GPT-5",
+          "74.4",
+          "-",
+          "2025-10-15"
+        ],
+        [
+          "20",
+          "mini-SWE-agent + Claude 4.5 Opus (20251101) (medium)",
+          "74.4",
+          "medium",
+          "2025-11-24"
+        ]
+      ]
+    },
+    {
+      "id": "b2",
+      "category": "代码与工程",
+      "title": "SWE-rebench 当前可见窗口",
+      "count": 17,
+      "snapshot": "2026-08-28 页面当前可见数据；官方窗口 15/05/2026-01/07/2026。",
+      "track": "动态时间窗口；这是页面当时展示的全部 17 行，不是固定历史版 Top 20。",
+      "metric": "Resolved Rate，越高越好。",
+      "source": "https://swe-rebench.com/",
+      "sources": [
+        {
+          "title": "SWE-rebench",
+          "url": "https://swe-rebench.com/"
+        },
+        {
+          "title": "方法说明",
+          "url": "https://swe-rebench.com/about"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / Agent（官方标签）",
+        "Resolved Rate %"
+      ],
+      "rows": [
+        [
+          "1",
+          "Fable 5 [high]",
+          "64.5"
+        ],
+        [
+          "2",
+          "Grok 4.5 [high]",
+          "63.8"
+        ],
+        [
+          "3",
+          "Opus 5 [high]",
+          "63.4"
+        ],
+        [
+          "4",
+          "GLM-5.2 [high]",
+          "62.9"
+        ],
+        [
+          "5",
+          "GPT-5.6 Sol [medium]",
+          "62.3"
+        ],
+        [
+          "6",
+          "Junie Agent",
+          "61.8"
+        ],
+        [
+          "7",
+          "Claude Code Agent",
+          "60.4"
+        ],
+        [
+          "8",
+          "Codex Agent",
+          "58.0"
+        ],
+        [
+          "9",
+          "Sonnet 5 [high]",
+          "56.8"
+        ],
+        [
+          "10",
+          "Cursor Agent",
+          "51.7"
+        ],
+        [
+          "11",
+          "MiniMax M3",
+          "47.2"
+        ],
+        [
+          "12",
+          "MiMo V2.5 Pro",
+          "46.5"
+        ],
+        [
+          "13",
+          "GPT-5.6 Luna [medium]",
+          "43.6"
+        ],
+        [
+          "14",
+          "DeepSeek-V4 Pro [high]",
+          "40.2"
+        ],
+        [
+          "15",
+          "Qwen3.6-27B",
+          "31.2"
+        ],
+        [
+          "16",
+          "Qwen3.6-35B-A3B",
+          "24.7"
+        ],
+        [
+          "17",
+          "Qwen3.5-35B-A3B",
+          "17.1"
+        ]
+      ]
+    },
+    {
+      "id": "b3",
+      "category": "代码与工程",
+      "title": "BigCodeBench-Hard / Instruct",
+      "count": 20,
+      "snapshot": "2026-08-28 读取官方 JSON。",
+      "track": "BigCodeBench-Hard（约 148 题）→ Instruct；greedy decoding。",
+      "metric": "calibrated Pass@1，越高越好。",
+      "source": "https://bigcode-bench.github.io/",
+      "sources": [
+        {
+          "title": "BigCodeBench",
+          "url": "https://bigcode-bench.github.io/"
+        },
+        {
+          "title": "官方 Hard 结果 JSON",
+          "url": "https://bigcode-bench.github.io/results-hard.json"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / Agent 配置",
+        "Instruct calibrated Pass@1 %"
+      ],
+      "rows": [
+        [
+          "1",
+          "o3-mini-2025-01-31 (temperature=1, reasoning=medium)",
+          "33.1"
+        ],
+        [
+          "2",
+          "o3-mini-2025-01-31 (temperature=1, reasoning=high)",
+          "32.4"
+        ],
+        [
+          "3",
+          "o1-2024-12-17 (temperature=1, reasoning=high)",
+          "32.4"
+        ],
+        [
+          "4",
+          "Claude-3.7-Sonnet-20250219 (temperature=1, length=12800, reasoning=3200)",
+          "32.4"
+        ],
+        [
+          "5",
+          "Quasar-Alpha",
+          "31.8"
+        ],
+        [
+          "6",
+          "GPT-4.1-Mini-2025-04-14",
+          "31.8"
+        ],
+        [
+          "7",
+          "GPT-4.1-2025-04-14",
+          "31.8"
+        ],
+        [
+          "8",
+          "Claude-3.7-Sonnet-20250219",
+          "31.8"
+        ],
+        [
+          "9",
+          "o3-mini-2025-01-31 (temperature=1, reasoning=low)",
+          "31.1"
+        ],
+        [
+          "10",
+          "Grok-3-Mini-Beta (temperature=1, reasoning=low)",
+          "31.1"
+        ],
+        [
+          "11",
+          "Optimus-Alpha",
+          "30.4"
+        ],
+        [
+          "12",
+          "o1-2024-12-17 (temperature=1, reasoning=low)",
+          "29.7"
+        ],
+        [
+          "13",
+          "QwQ-32B (w/ Reasoning)",
+          "29.7"
+        ],
+        [
+          "14",
+          "Gemini-2.5-Pro-Exp-03-25",
+          "29.7"
+        ],
+        [
+          "15",
+          "DeepSeek-R1",
+          "29.7"
+        ],
+        [
+          "16",
+          "Athene-V2-Agent",
+          "29.7"
+        ],
+        [
+          "17",
+          "Qwen2.5-Max",
+          "29.1"
+        ],
+        [
+          "18",
+          "GPT-4-Turbo-2024-04-09",
+          "29.1"
+        ],
+        [
+          "19",
+          "o1-2024-12-17 (temperature=1, reasoning=medium)",
+          "28.4"
+        ],
+        [
+          "20",
+          "Llama-3.3-70B-Instruct",
+          "28.4"
+        ]
+      ]
+    },
+    {
+      "id": "b4",
+      "category": "代码与工程",
+      "title": "Aider Polyglot",
+      "count": 20,
+      "snapshot": "2026-08-28 读取官方 YAML。",
+      "track": "Aider Polyglot，225 个 Exercism 题，覆盖 C++ / Go / Java / JavaScript / Python / Rust。",
+      "metric": "Pass Rate 1（主）与 Pass Rate 2，越高越好；命令和 edit format 原样保留。",
+      "source": "https://aider.chat/docs/leaderboards/",
+      "sources": [
+        {
+          "title": "Aider leaderboards",
+          "url": "https://aider.chat/docs/leaderboards/"
+        },
+        {
+          "title": "官方 Polyglot 数据",
+          "url": "https://github.com/Aider-AI/aider/blob/main/aider/website/_data/polyglot_leaderboard.yml"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / 完整命令（脚手架为 aider）",
+        "Pass Rate 1 %",
+        "Pass Rate 2 %",
+        "Edit format"
+      ],
+      "rows": [
+        [
+          "1",
+          "gpt-5 (high) - `aider --model openai/gpt-5`",
+          "52.0",
+          "88.0",
+          "diff"
+        ],
+        [
+          "2",
+          "gpt-5 (medium) - `aider --model openai/gpt-5`",
+          "49.8",
+          "86.7",
+          "diff"
+        ],
+        [
+          "3",
+          "gemini-2.5-pro-preview-06-05 (32k think) - `aider --model gemini/gemini-2.5-pro-preview-06-05 --thinking-tokens 32k`",
+          "46.2",
+          "83.1",
+          "diff-fenced"
+        ],
+        [
+          "4",
+          "gemini-2.5-pro-preview-06-05 (default think) - `aider --model gemini/gemini-2.5-pro-preview-06-05`",
+          "44.9",
+          "79.1",
+          "diff-fenced"
+        ],
+        [
+          "5",
+          "o3-pro (high) - `aider --model o3-pro`",
+          "43.6",
+          "84.9",
+          "diff"
+        ],
+        [
+          "6",
+          "gpt-5 (low) - `aider --model openai/gpt-5`",
+          "43.1",
+          "81.3",
+          "diff"
+        ],
+        [
+          "7",
+          "Gemini 2.5 Pro Preview 03-25 - `aider --model gemini/gemini-2.5-pro-preview-03-25`",
+          "40.9",
+          "72.9",
+          "diff-fenced"
+        ],
+        [
+          "8",
+          "o3 - `aider --model o3`",
+          "40.9",
+          "76.9",
+          "diff"
+        ],
+        [
+          "9",
+          "grok-4 (high) - `aider --model openrouter/x-ai/grok-4`",
+          "40.9",
+          "79.6",
+          "diff"
+        ],
+        [
+          "10",
+          "o3 (high) - `aider --model o3 --reasoning-effort high`",
+          "40.0",
+          "81.3",
+          "diff"
+        ],
+        [
+          "11",
+          "DeepSeek-V3.2-Exp (Reasoner) - `aider --model deepseek/deepseek-reasoner`",
+          "39.6",
+          "74.2",
+          "diff"
+        ],
+        [
+          "12",
+          "DeepSeek-V3.2-Exp (Chat) - `aider --model deepseek/deepseek-chat`",
+          "38.7",
+          "70.2",
+          "diff"
+        ],
+        [
+          "13",
+          "claude-opus-4-20250514 (32k thinking) - `aider --model claude-opus-4-20250514`",
+          "37.3",
+          "72.0",
+          "diff"
+        ],
+        [
+          "14",
+          "Gemini 2.5 Pro Preview 05-06 - `aider --model gemini/gemini-2.5-pro-preview-05-06`",
+          "36.4",
+          "76.9",
+          "diff-fenced"
+        ],
+        [
+          "15",
+          "o3 (high) + gpt-4.1 - `aider --model o3`",
+          "34.8",
+          "78.2",
+          "architect"
+        ],
+        [
+          "16",
+          "DeepSeek R1 (0528) - `aider --model deepseek/deepseek-reasoner`",
+          "34.4",
+          "71.4",
+          "diff"
+        ],
+        [
+          "17",
+          "claude-opus-4-20250514 (no think) - `aider --model claude-opus-4-20250514`",
+          "32.9",
+          "70.7",
+          "diff"
+        ],
+        [
+          "18",
+          "claude-3-7-sonnet-20250219 (32k thinking tokens) - `aider --model anthropic/claude-3-7-sonnet-20250219 --thinking-tokens 32k`",
+          "29.3",
+          "64.9",
+          "diff"
+        ],
+        [
+          "19",
+          "Qwen3 235B A22B diff, no think, Alibaba API - `aider --model openai/qwen3-235b-a22b`",
+          "28.9",
+          "59.6",
+          "diff"
+        ],
+        [
+          "20",
+          "DeepSeek V3 (0324) - `aider --model deepseek/deepseek-chat`",
+          "28.0",
+          "55.1",
+          "diff"
+        ]
+      ]
+    },
+    {
+      "id": "b5",
+      "category": "代码与工程",
+      "title": "SciCode",
+      "count": 20,
+      "snapshot": "2026-08-28。",
+      "track": "SciCode，80 个主问题、338 个子问题。",
+      "metric": "Main Problem Resolve Rate（主）与 Subproblem，越高越好。",
+      "source": "https://scicode-bench.github.io/leaderboard/",
+      "sources": [
+        {
+          "title": "SciCode leaderboard",
+          "url": "https://scicode-bench.github.io/leaderboard/"
+        },
+        {
+          "title": "SciCode 官方仓库",
+          "url": "https://github.com/scicode-bench/SciCode"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型",
+        "主问题解决率 %",
+        "子问题 %"
+      ],
+      "rows": [
+        [
+          "1",
+          "OpenAI o3-mini-low",
+          "10.8",
+          "33.3"
+        ],
+        [
+          "2",
+          "OpenAI o3-mini-high",
+          "9.2",
+          "34.4"
+        ],
+        [
+          "3",
+          "OpenAI o3-mini-medium",
+          "9.2",
+          "33.0"
+        ],
+        [
+          "4",
+          "OpenAI o1-preview",
+          "7.7",
+          "28.5"
+        ],
+        [
+          "5",
+          "Deepseek-R1",
+          "4.6",
+          "28.5"
+        ],
+        [
+          "6",
+          "Claude3.5-Sonnet",
+          "4.6",
+          "26.0"
+        ],
+        [
+          "7",
+          "Claude3.5-Sonnet (new)",
+          "4.6",
+          "25.3"
+        ],
+        [
+          "8",
+          "Deepseek-v3",
+          "3.1",
+          "23.7"
+        ],
+        [
+          "9",
+          "Deepseek-Coder-v2",
+          "3.1",
+          "21.2"
+        ],
+        [
+          "10",
+          "GPT-4o",
+          "1.5",
+          "25.0"
+        ],
+        [
+          "11",
+          "GPT-4-Turbo",
+          "1.5",
+          "22.9"
+        ],
+        [
+          "12",
+          "OpenAI o1-mini",
+          "1.5",
+          "22.2"
+        ],
+        [
+          "13",
+          "Gemini 1.5 Pro",
+          "1.5",
+          "21.9"
+        ],
+        [
+          "14",
+          "Claude3-Opus",
+          "1.5",
+          "21.5"
+        ],
+        [
+          "15",
+          "Llama-3.1-405B-Chat",
+          "1.5",
+          "19.8"
+        ],
+        [
+          "16",
+          "Claude3-Sonnet",
+          "1.5",
+          "17.0"
+        ],
+        [
+          "17",
+          "Qwen2-72B-Instruct",
+          "1.5",
+          "17.0"
+        ],
+        [
+          "18",
+          "Llama-3.1-70B-Chat",
+          "0.0",
+          "17.0"
+        ],
+        [
+          "19",
+          "Mixtral-8x22B-Instruct",
+          "0.0",
+          "16.3"
+        ],
+        [
+          "20",
+          "Llama-3-70B-Chat",
+          "0.0",
+          "14.6"
+        ]
+      ]
+    },
+    {
+      "id": "b6",
+      "category": "代码与工程",
+      "title": "MLE-bench",
+      "count": 3,
+      "snapshot": "2026-08-28；官方 README 于 2026-04-24 说明暂不接受新提交。",
+      "track": "MLE-bench；官方表分 Low/Lite、Medium、High、All。",
+      "metric": "Kaggle 竞赛奖牌率，越高越好；官方只公开 3 条，全部列出。",
+      "source": "https://github.com/openai/mle-bench/",
+      "sources": [
+        {
+          "title": "OpenAI MLE-bench",
+          "url": "https://github.com/openai/mle-bench/"
+        }
+      ],
+      "headers": [
+        "官方行",
+        "Agent",
+        "LLM",
+        "Low/Lite %",
+        "Medium %",
+        "High %",
+        "All %",
+        "日期"
+      ],
+      "rows": [
+        [
+          "1",
+          "Famou-Agent 2.0",
+          "Gemini-3-Pro-Preview",
+          "80.3 ± 1.52",
+          "64.04 ± 2.32",
+          "42.22 ± 2.22",
+          "64.44 ± 1.18",
+          "2026-02-23"
+        ],
+        [
+          "2",
+          "AIBuildAI",
+          "Claude-Opus-4.6",
+          "77.27 ± 0.00",
+          "61.40 ± 0.88",
+          "46.67 ± 0.00",
+          "63.11 ± 0.44",
+          "2026-03-06"
+        ],
+        [
+          "3",
+          "CAIR MARS+",
+          "Gemini-3-Pro-Preview",
+          "78.79 ± 1.52",
+          "60.53 ± 1.52",
+          "44.44 ± 2.22",
+          "62.67 ± 0.77",
+          "2026-02-17"
+        ]
+      ]
+    },
+    {
+      "id": "c1",
+      "category": "推理与知识",
+      "title": "GPQA Diamond",
+      "count": 8,
+      "snapshot": "2026-08-28；官方页面可检索正文仅公开前 8 行。",
+      "track": "GPQA Diamond，198 道专家级生物、化学、物理选择题。",
+      "metric": "accuracy，越高越好。",
+      "source": "https://epoch.ai/benchmarks/gpqa-diamond",
+      "sources": [
+        {
+          "title": "Epoch AI GPQA Diamond",
+          "url": "https://epoch.ai/benchmarks/gpqa-diamond"
+        },
+        {
+          "title": "Epoch 数据使用说明",
+          "url": "https://epoch.ai/benchmarks/use-this-data"
+        },
+        {
+          "title": "官方 Benchmark Data ZIP",
+          "url": "https://epoch.ai/data/benchmark_data.zip"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / 系统",
+        "准确率"
+      ],
+      "rows": [
+        [
+          "1",
+          "GPT-5.4 Pro (2026-03-05, xhigh)",
+          "94.6%"
+        ],
+        [
+          "2",
+          "Gemini 3.1 Pro Preview",
+          "94.1%"
+        ],
+        [
+          "3",
+          "GPT-5.5 Pre Release (xhigh)",
+          "94.0%"
+        ],
+        [
+          "4",
+          "GPT-5.5 Pro Pre Release (xhigh)",
+          "93.9%"
+        ],
+        [
+          "5",
+          "GPT-5.6 Sol (max)",
+          "93.5%"
+        ],
+        [
+          "6",
+          "Grok 4.5 (high)",
+          "93.4%"
+        ],
+        [
+          "7",
+          "GPT-5.6 Terra (max)",
+          "93.3%"
+        ],
+        [
+          "8",
+          "GPT-5.4 (2026-03-05, xhigh)",
+          "93.3%"
+        ]
+      ]
+    },
+    {
+      "id": "c2",
+      "category": "推理与知识",
+      "title": "Humanity’s Last Exam",
+      "count": 20,
+      "snapshot": "2026-08-28。",
+      "track": "HLE finalized public set（2,500 题）。",
+      "metric": "accuracy，越高越好；RMS calibration error 不用于本表排序；页面名次与并列标签原样保留。",
+      "source": "https://labs.scale.com/leaderboard/humanitys_last_exam",
+      "sources": [
+        {
+          "title": "Scale Labs HLE leaderboard",
+          "url": "https://labs.scale.com/leaderboard/humanitys_last_exam"
+        }
+      ],
+      "headers": [
+        "页面名次",
+        "模型 / 系统",
+        "accuracy"
+      ],
+      "rows": [
+        [
+          "1",
+          "gemini-3.1-pro-preview (thinking high)",
+          "46.44±1.96"
+        ],
+        [
+          "1",
+          "gpt-5.4-pro-2026-03-05",
+          "44.32±1.95"
+        ],
+        [
+          "3",
+          "Muse Spark",
+          "40.56±1.92"
+        ],
+        [
+          "3",
+          "gemini-3-pro-preview",
+          "37.52±1.90"
+        ],
+        [
+          "4",
+          "gpt-5.4-2026-03-05 (xhigh thinking)",
+          "36.24±1.88"
+        ],
+        [
+          "4",
+          "claude-opus-4-7",
+          "36.20±1.88"
+        ],
+        [
+          "4",
+          "claude-opus-4-6-thinking-max",
+          "34.44±1.86"
+        ],
+        [
+          "5",
+          "gpt-5-pro-2025-10-06",
+          "31.64±1.82"
+        ],
+        [
+          "9",
+          "gpt-5.2-2025-12-11",
+          "27.80±1.76"
+        ],
+        [
+          "9",
+          "gpt-5-2025-08-07",
+          "25.32±1.70"
+        ],
+        [
+          "9",
+          "claude-opus-4-5-20251101-thinking",
+          "25.20±1.70"
+        ],
+        [
+          "10",
+          "kimi-k2.5",
+          "24.37±1.81"
+        ],
+        [
+          "12",
+          "gpt-5.1-thinking",
+          "23.68±1.67"
+        ],
+        [
+          "13",
+          "gemini-2.5-pro-preview-06-05",
+          "21.64±1.61"
+        ],
+        [
+          "13",
+          "o3 (high) (April 2025)",
+          "20.32±1.58"
+        ],
+        [
+          "13",
+          "gpt-5-mini-2025-08-07",
+          "19.44±1.55"
+        ],
+        [
+          "13",
+          "o3 (medium) (April 2025)",
+          "19.20±1.54"
+        ],
+        [
+          "13",
+          "claude-opus-4-6 (Non-Thinking)",
+          "19.00±1.54"
+        ],
+        [
+          "14",
+          "Gemini 2.5 Pro Experimental (March 2025)",
+          "18.16±1.51"
+        ],
+        [
+          "14",
+          "Gemini 2.5 Pro Preview (May 06 2025)",
+          "17.80±1.50"
+        ]
+      ]
+    },
+    {
+      "id": "c3",
+      "category": "推理与知识",
+      "title": "FrontierMath Tier 4 (v2)",
+      "count": 20,
+      "snapshot": "2026-08-28；官方说明 v2 于 2026-06-12 修订。",
+      "track": "FrontierMath Tier 4 (v2)，43 道极难研究级数学题，默认私有集。",
+      "metric": "accuracy，越高越好。",
+      "source": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2",
+      "sources": [
+        {
+          "title": "Epoch AI FrontierMath Tier 4 v2",
+          "url": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2"
+        },
+        {
+          "title": "Epoch 数据使用说明",
+          "url": "https://epoch.ai/benchmarks/use-this-data"
+        },
+        {
+          "title": "官方 Benchmark Data ZIP",
+          "url": "https://epoch.ai/data/benchmark_data.zip"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / 系统",
+        "accuracy"
+      ],
+      "rows": [
+        [
+          "1",
+          "Claude Fable 5 (max)",
+          "87.8% ±5.2%"
+        ],
+        [
+          "2",
+          "GPT-5.5 Pro (xhigh)",
+          "78.0% ±6.5%"
+        ],
+        [
+          "3",
+          "AI co-mathematician",
+          "75.6% ±6.7%"
+        ],
+        [
+          "4",
+          "GPT-5.5 (xhigh)",
+          "72.5% ±7.1%"
+        ],
+        [
+          "5",
+          "GPT-5.4 Pro (xhigh)",
+          "58.5% ±7.8%"
+        ],
+        [
+          "6",
+          "Claude Opus 4.8 (max)",
+          "56.1% ±7.8%"
+        ],
+        [
+          "7",
+          "GPT-5.4 (xhigh)",
+          "49.0% ±8.0%"
+        ],
+        [
+          "8",
+          "GPT-5.2 Pro (xhigh)",
+          "46.0% ±7.8%"
+        ],
+        [
+          "9",
+          "Qwen3.7-Max",
+          "34.1% ±7.5%"
+        ],
+        [
+          "10",
+          "Claude Opus 4.7 (max)",
+          "31.7% ±7.4%"
+        ],
+        [
+          "11",
+          "GPT-5.2 (xhigh)",
+          "31.7% ±7.3%"
+        ],
+        [
+          "12",
+          "GLM-5.2 (max)",
+          "29.3% ±7.2%"
+        ],
+        [
+          "13",
+          "Gemini 3.1 Pro Preview",
+          "26.8% ±7.0%"
+        ],
+        [
+          "14",
+          "Claude Opus 4.6 (max)",
+          "26.8% ±7.0%"
+        ],
+        [
+          "15",
+          "Gemini 3.5 Flash (high)",
+          "26.8% ±7.0%"
+        ],
+        [
+          "16",
+          "Kimi K2.6",
+          "25.6% ±7.1%"
+        ],
+        [
+          "17",
+          "GPT-5 (high)",
+          "22.0% ±6.5%"
+        ],
+        [
+          "18",
+          "GPT-5 Pro (high)",
+          "19.5% ±6.3%"
+        ],
+        [
+          "19",
+          "Gemini 3 Flash",
+          "17.1% ±5.9%"
+        ],
+        [
+          "20",
+          "Grok 4.3 Beta",
+          "14.6% ±5.6%"
+        ]
+      ]
+    },
+    {
+      "id": "c4",
+      "category": "推理与知识",
+      "title": "MathArena Overall 当前可见结果",
+      "count": 4,
+      "snapshot": "2026-08-28；官方 Overall 页面当前只可核验 4 个推荐条目。",
+      "track": "MathArena Overall，聚合多个未污染数学竞赛。",
+      "metric": "expected performance（IRT 估计平均正确率），越高越好；至少回答 42 题才进入图表。",
+      "source": "https://matharena.ai/",
+      "sources": [
+        {
+          "title": "MathArena",
+          "url": "https://matharena.ai/"
+        }
+      ],
+      "headers": [
+        "页面顺序",
+        "模型 / 系统",
+        "expected performance"
+      ],
+      "rows": [
+        [
+          "1",
+          "Claude-Opus-5 (max)",
+          "84.4% ±2.8%"
+        ],
+        [
+          "2",
+          "GPT-5.6-Sol (max)",
+          "79.7% ±1.6%"
+        ],
+        [
+          "3",
+          "GPT-5.5 (xhigh)",
+          "77.8% ±1.6%"
+        ],
+        [
+          "-",
+          "Kimi K3 (Think)",
+          "69.7% ±1.3%（页面标注 Best open model）"
+        ]
+      ]
+    },
+    {
+      "id": "c5",
+      "category": "推理与知识",
+      "title": "SimpleQA v1 当前可核验结果",
+      "count": 6,
+      "snapshot": "官方 Kaggle 页最后更新 2026-08-13；本附录核查于 2026-08-28。",
+      "track": "SimpleQA v1。",
+      "metric": "leaderboard score / accuracy，越高越好。",
+      "source": "https://openai.com/index/introducing-simpleqa/",
+      "sources": [
+        {
+          "title": "OpenAI SimpleQA",
+          "url": "https://openai.com/index/introducing-simpleqa/"
+        },
+        {
+          "title": "官方 simple-evals 实现",
+          "url": "https://github.com/openai/simple-evals/blob/main/simpleqa_eval.py"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / 系统",
+        "score"
+      ],
+      "rows": [
+        [
+          "1",
+          "Gemini 3.1 Pro Preview",
+          "74.8%"
+        ],
+        [
+          "2",
+          "Gemini 3 Pro Preview",
+          "70.5%"
+        ],
+        [
+          "3",
+          "Gemini 3.7 Flash",
+          "69.0%"
+        ],
+        [
+          "4",
+          "GPT-5.6 Sol",
+          "67.7%"
+        ],
+        [
+          "5",
+          "Gemini 3.5 Flash",
+          "66.9%"
+        ],
+        [
+          "6",
+          "Gemini 3.6 Flash",
+          "65.6%"
+        ]
+      ]
+    },
+    {
+      "id": "d1",
+      "category": "Agent 与工具",
+      "title": "BFCL V4 - Overall",
+      "count": 20,
+      "snapshot": "官方页面标注最后更新 2026-04-12；本附录核查于 2026-08-28。",
+      "track": "BFCL V4 → Overall，FC 与 Prompt 系统按官方默认表混排。",
+      "metric": "Overall Accuracy（各子类别不加权平均），越高越好。",
+      "source": "https://gorilla.cs.berkeley.edu/leaderboard",
+      "sources": [
+        {
+          "title": "BFCL leaderboard",
+          "url": "https://gorilla.cs.berkeley.edu/leaderboard"
+        },
+        {
+          "title": "官方 CSV",
+          "url": "https://gorilla.cs.berkeley.edu/data_overall.csv"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型（官方完整标签）",
+        "Scaffold / effort",
+        "Overall Acc"
+      ],
+      "rows": [
+        [
+          "1",
+          "Claude-Opus-4-5-20251101 (FC)",
+          "FC / -",
+          "77.47%"
+        ],
+        [
+          "2",
+          "Claude-Sonnet-4-5-20250929 (FC)",
+          "FC / -",
+          "73.24%"
+        ],
+        [
+          "3",
+          "Gemini-3-Pro-Preview (Prompt)",
+          "Prompt / -",
+          "72.51%"
+        ],
+        [
+          "4",
+          "GLM-4.6 (FC thinking)",
+          "FC / thinking",
+          "72.38%"
+        ],
+        [
+          "5",
+          "Grok-4-1-fast-reasoning (FC)",
+          "FC / reasoning",
+          "69.57%"
+        ],
+        [
+          "6",
+          "Claude-Haiku-4-5-20251001 (FC)",
+          "FC / -",
+          "68.70%"
+        ],
+        [
+          "7",
+          "Gemini-3-Pro-Preview (FC)",
+          "FC / -",
+          "68.14%"
+        ],
+        [
+          "8",
+          "o3-2025-04-16 (Prompt)",
+          "Prompt / -",
+          "63.05%"
+        ],
+        [
+          "9",
+          "Grok-4-0709 (Prompt)",
+          "Prompt / -",
+          "62.97%"
+        ],
+        [
+          "10",
+          "Grok-4-0709 (FC)",
+          "FC / -",
+          "61.38%"
+        ],
+        [
+          "11",
+          "Moonshotai-Kimi-K2-Instruct (FC)",
+          "FC / -",
+          "59.06%"
+        ],
+        [
+          "12",
+          "Grok-4-1-fast-non-reasoning (FC)",
+          "FC / non-reasoning",
+          "58.29%"
+        ],
+        [
+          "13",
+          "Command A Reasoning (FC)",
+          "FC / Reasoning",
+          "57.06%"
+        ],
+        [
+          "14",
+          "DeepSeek-V3.2-Exp (Prompt + Thinking)",
+          "Prompt / Thinking",
+          "56.73%"
+        ],
+        [
+          "15",
+          "Gemini-2.5-Flash (FC)",
+          "FC / -",
+          "56.24%"
+        ],
+        [
+          "16",
+          "GPT-5.2-2025-12-11 (FC)",
+          "FC / -",
+          "55.87%"
+        ],
+        [
+          "17",
+          "GPT-5-mini-2025-08-07 (FC)",
+          "FC / -",
+          "55.46%"
+        ],
+        [
+          "18",
+          "xLAM-2-32b-fc-r (FC)",
+          "FC / -",
+          "54.66%"
+        ],
+        [
+          "19",
+          "DeepSeek-V3.2-Exp (FC)",
+          "FC / -",
+          "54.12%"
+        ],
+        [
+          "20",
+          "GPT-4.1-2025-04-14 (FC)",
+          "FC / -",
+          "53.96%"
+        ]
+      ]
+    },
+    {
+      "id": "d2",
+      "category": "Agent 与工具",
+      "title": "τ²-bench Text 当前公开总榜",
+      "count": 3,
+      "snapshot": "2026-08-28；官方首页只公开总榜前三。",
+      "track": "τ²-bench Text，Retail / Airline / Telecom。",
+      "metric": "Pass^1，越高越好；官方首页未公开 scaffold / effort。",
+      "source": "https://taubench.com/",
+      "sources": [
+        {
+          "title": "τ-bench",
+          "url": "https://taubench.com/"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型",
+        "组织",
+        "Pass^1"
+      ],
+      "rows": [
+        [
+          "1",
+          "Qwen3.5-397B-A17B",
+          "Alibaba Cloud",
+          "87.9%"
+        ],
+        [
+          "2",
+          "Gemini 3.0 Pro",
+          "Google",
+          "85.4%"
+        ],
+        [
+          "3",
+          "Claude Opus 4.5",
+          "Anthropic",
+          "85.3%"
+        ]
+      ]
+    },
+    {
+      "id": "d3",
+      "category": "Agent 与工具",
+      "title": "OSWorld 2.0 默认 500 steps",
+      "count": 10,
+      "snapshot": "官方 JSON 更新时间 2026-06-25；本附录核查于 2026-08-28。",
+      "track": "OSWorld 2.0，task version `v2026.06.24`，默认 step budget 500。",
+      "metric": "Binary accuracy（主）与 Partial，越高越好。",
+      "source": "https://osworld-v2.xlang.ai/",
+      "sources": [
+        {
+          "title": "OSWorld 2.0 leaderboard",
+          "url": "https://osworld-v2.xlang.ai/"
+        },
+        {
+          "title": "official-results.json",
+          "url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-opus48-batched-v2"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型",
+        "Scaffold / effort（官方字段）",
+        "Binary",
+        "Partial"
+      ],
+      "rows": [
+        [
+          "1",
+          "Claude Opus 4.8",
+          "batched tool / max",
+          "20.60%",
+          "54.80%"
+        ],
+        [
+          "2",
+          "Claude Opus 4.8",
+          "standard / max",
+          "18.52%",
+          "49.33%"
+        ],
+        [
+          "3",
+          "Claude Opus 4.7",
+          "batched tool / max",
+          "18.20%",
+          "48.91%"
+        ],
+        [
+          "4",
+          "Claude Opus 4.7",
+          "standard / max, 500",
+          "13.90%",
+          "49.10%"
+        ],
+        [
+          "5",
+          "GPT-5.5",
+          "batch tool / xhigh, 500",
+          "13.00%",
+          "49.50%"
+        ],
+        [
+          "6",
+          "Claude Sonnet 4.6",
+          "standard / medium, 500",
+          "9.30%",
+          "33.90%"
+        ],
+        [
+          "7",
+          "Claude Sonnet 4.6",
+          "standard / max, 500",
+          "8.30%",
+          "41.50%"
+        ],
+        [
+          "8",
+          "MiniMax M3",
+          "standard / enabled, 500",
+          "4.60%",
+          "22.30%"
+        ],
+        [
+          "9",
+          "Kimi 2.6",
+          "standard / enabled, 500",
+          "4.60%",
+          "22.10%"
+        ],
+        [
+          "10",
+          "Qwen 3.7-Plus",
+          "standard / thinking, 500",
+          "2.80%",
+          "21.50%"
+        ]
+      ]
+    },
+    {
+      "id": "d4",
+      "category": "Agent 与工具",
+      "title": "ToolBench / ToolEval default evalset",
+      "count": 8,
+      "snapshot": "2026-08-28 读取官方静态 CSV。",
+      "track": "ToolEval default evalset。",
+      "metric": "WinRate，越高越好；官方 CSV 未提供 effort。",
+      "source": "https://github.com/OpenBMB/ToolBench/blob/master/docs/index.html",
+      "sources": [
+        {
+          "title": "ToolBench ToolEval",
+          "url": "https://github.com/OpenBMB/ToolBench/blob/master/docs/index.html"
+        },
+        {
+          "title": "官方 CSV",
+          "url": "https://raw.githubusercontent.com/OpenBMB/ToolBench/master/toolbench/tooleval/results/leaderboard%23%23%23default_evalset%23%23%23tooleval_gpt-3.5-turbo_normalized%23%23%23ChatGPT-DFSDT.csv"
+        }
+      ],
+      "headers": [
+        "排名",
+        "Method（scaffold）",
+        "WinRate"
+      ],
+      "rows": [
+        [
+          "1",
+          "GPT4-DFSDT",
+          "70.4"
+        ],
+        [
+          "2",
+          "GPT4-ReACT",
+          "64.4"
+        ],
+        [
+          "3",
+          "ChatGPT-DFSDT",
+          "64.3"
+        ],
+        [
+          "4",
+          "ToolLLaMA-DFSDT-Retriever",
+          "63.1"
+        ],
+        [
+          "5",
+          "ToolLLaMA-DFSDT",
+          "60.0"
+        ],
+        [
+          "6",
+          "ChatGPT-ReACT",
+          "50.0"
+        ],
+        [
+          "7",
+          "Text-Davinci-003-DFSDT",
+          "46.3"
+        ],
+        [
+          "8",
+          "Claude-2-DFSDT",
+          "43.5"
+        ]
+      ]
+    },
+    {
+      "id": "d5",
+      "category": "Agent 与工具",
+      "title": "BrowseComp",
+      "count": 16,
+      "snapshot": "官方 Kaggle 榜最后更新 2025-09-29；本附录核查于 2026-08-28。",
+      "track": "BrowseComp，1,266 questions。",
+      "metric": "accuracy，越高越好；官方表未公开 scaffold / effort。",
+      "source": "https://openai.com/index/browsecomp/",
+      "sources": [
+        {
+          "title": "OpenAI BrowseComp",
+          "url": "https://openai.com/index/browsecomp/"
+        },
+        {
+          "title": "官方 simple-evals 仓库",
+          "url": "https://github.com/openai/simple-evals"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型",
+        "accuracy"
+      ],
+      "rows": [
+        [
+          "1",
+          "Gemini 3.1 Pro Preview",
+          "31.2%"
+        ],
+        [
+          "2",
+          "GPT-5",
+          "20.1%"
+        ],
+        [
+          "3",
+          "Gemini 3 Flash Preview",
+          "16.9%"
+        ],
+        [
+          "4",
+          "Gemini 2.5 Pro Preview",
+          "7.8%"
+        ],
+        [
+          "5",
+          "o1",
+          "6.3%"
+        ],
+        [
+          "6",
+          "GPT-4.1",
+          "3.6%"
+        ],
+        [
+          "7",
+          "o4 mini",
+          "3.3%"
+        ],
+        [
+          "8",
+          "DeepSeek-R1",
+          "3.1%"
+        ],
+        [
+          "9",
+          "Deepseek V3.1",
+          "2.6%"
+        ],
+        [
+          "10",
+          "Gemini 2.5 Flash Preview",
+          "2.5%"
+        ],
+        [
+          "11",
+          "Grok 3 Mini",
+          "1.7%"
+        ],
+        [
+          "12",
+          "gpt-oss-120b",
+          "1.6%"
+        ],
+        [
+          "13",
+          "o3 mini",
+          "1.5%"
+        ],
+        [
+          "14",
+          "DeepSeek-V3",
+          "1.3%"
+        ],
+        [
+          "15",
+          "Grok 3",
+          "1.3%"
+        ],
+        [
+          "16",
+          "gpt-oss-20b",
+          "1.3%"
+        ]
+      ]
+    },
+    {
+      "id": "d6",
+      "category": "Agent 与工具",
+      "title": "APEX-Agents 当前公开总榜",
+      "count": 3,
+      "snapshot": "2026-08-28；Mercor 官方 landing 只公开前三。",
+      "track": "APEX-Agents，investment banking / management consulting / corporate law。",
+      "metric": "Pass@1 / 官方 landing 分数，越高越好。",
+      "source": "https://www.mercor.com/apex/",
+      "sources": [
+        {
+          "title": "Mercor APEX",
+          "url": "https://www.mercor.com/apex/"
+        },
+        {
+          "title": "APEX-Agents paper",
+          "url": "https://arxiv.org/abs/2601.14242"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / effort",
+        "分数"
+      ],
+      "rows": [
+        [
+          "1",
+          "Opus 5 Max",
+          "60.6% ±3.6%"
+        ],
+        [
+          "2",
+          "Fable 5 Max",
+          "59.2% ±3.7%"
+        ],
+        [
+          "3",
+          "Muse Spark 1.1 xHigh",
+          "58.1% ±3.4%"
+        ]
+      ]
+    },
+    {
+      "id": "e1",
+      "category": "多模态",
+      "title": "Arena Vision - Overall 当前可核验结果",
+      "count": 6,
+      "snapshot": "官方页面日期 2026-08-21；本附录核查于 2026-08-28。",
+      "track": "Vision Arena → Overall；不混入 Image、Video 等独立榜。",
+      "metric": "Elo / 分数，越高越好。",
+      "source": "https://arena.ai/leaderboard/vision/overall",
+      "sources": [
+        {
+          "title": "Arena Vision Overall",
+          "url": "https://arena.ai/leaderboard/vision/overall"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型（官方标签）",
+        "分数"
+      ],
+      "rows": [
+        [
+          "1",
+          "claude-fable-5",
+          "1312±9"
+        ],
+        [
+          "2",
+          "qwen3.8-max",
+          "1302±8"
+        ],
+        [
+          "3",
+          "claude-opus-4-7-high",
+          "1301±7"
+        ],
+        [
+          "4",
+          "claude-opus-4-7",
+          "1299±7"
+        ],
+        [
+          "5",
+          "claude-opus-4-6-high",
+          "1299±7"
+        ],
+        [
+          "6",
+          "muse-spark",
+          "1294±9"
+        ]
+      ]
+    },
+    {
+      "id": "e2",
+      "category": "多模态",
+      "title": "Artificial Analysis Text-to-Video 当前可核验结果",
+      "count": 14,
+      "snapshot": "2026-08-28 动态页面可复核前 14。",
+      "track": "Text-to-Video 默认当前视图；不拼接 text-to-image、image-edit 或不同筛选器。",
+      "metric": "Video Arena Elo，越高越好。",
+      "source": "https://artificialanalysis.ai/embed/text-to-video-leaderboard/leaderboard/text-to-video",
+      "sources": [
+        {
+          "title": "Artificial Analysis Text-to-Video",
+          "url": "https://artificialanalysis.ai/embed/text-to-video-leaderboard/leaderboard/text-to-video"
+        },
+        {
+          "title": "API Reference",
+          "url": "https://artificialanalysis.ai/api-reference/"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型",
+        "Elo"
+      ],
+      "rows": [
+        [
+          "1",
+          "Wan 3.0",
+          "1241"
+        ],
+        [
+          "2",
+          "Gemini Omni Flash",
+          "1237"
+        ],
+        [
+          "3",
+          "Minimax H3 Max (post-trained by fal)",
+          "1235"
+        ],
+        [
+          "4",
+          "MiniMax H3",
+          "1226"
+        ],
+        [
+          "5",
+          "Dreamina Seedance 2.0",
+          "1221"
+        ],
+        [
+          "6",
+          "Wan2.7-260612",
+          "1157"
+        ],
+        [
+          "7",
+          "HappyHorse-1.1",
+          "1145"
+        ],
+        [
+          "8",
+          "HappyHorse-1.0",
+          "1121"
+        ],
+        [
+          "9",
+          "Kling 3.0 1080p Pro",
+          "1108"
+        ],
+        [
+          "10",
+          "Wan 2.7",
+          "1106"
+        ],
+        [
+          "11",
+          "SkyReels V4",
+          "1101"
+        ],
+        [
+          "12",
+          "Kling 3.0 720p Standard",
+          "1099"
+        ],
+        [
+          "13",
+          "Kling 3.0 Omni 720p Standard",
+          "1090"
+        ],
+        [
+          "14",
+          "Veo 3.1",
+          "1090"
+        ]
+      ]
+    },
+    {
+      "id": "e3",
+      "category": "多模态",
+      "title": "MMMU validation",
+      "count": 20,
+      "snapshot": "2026-08-28 读取官方 JSON。",
+      "track": "MMMU validation。",
+      "metric": "overall accuracy，越高越好；官方数据中的人类基线也按原顺序保留。",
+      "source": "https://mmmu-benchmark.github.io/leaderboard_data.json",
+      "sources": [
+        {
+          "title": "MMMU 官方数据",
+          "url": "https://mmmu-benchmark.github.io/leaderboard_data.json"
+        },
+        {
+          "title": "MMMU 官方仓库",
+          "url": "https://github.com/MMMU-Benchmark/MMMU"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / 基线",
+        "overall accuracy %"
+      ],
+      "rows": [
+        [
+          "1",
+          "Human Expert (High)",
+          "88.6"
+        ],
+        [
+          "2",
+          "GPT-5.1",
+          "85.4"
+        ],
+        [
+          "3",
+          "DreamPRM-1.5 (GPT-5-mini w/ thinking)",
+          "84.6"
+        ],
+        [
+          "4",
+          "GPT-5 w/ thinking",
+          "84.2"
+        ],
+        [
+          "5",
+          "Gemini 2.5 Pro Deep-Think",
+          "84.0"
+        ],
+        [
+          "6",
+          "o3",
+          "82.9"
+        ],
+        [
+          "7",
+          "Human Expert (Medium)",
+          "82.6"
+        ],
+        [
+          "8",
+          "o4-mini",
+          "81.6"
+        ],
+        [
+          "9",
+          "Claude Opus 4.5",
+          "80.7"
+        ],
+        [
+          "10",
+          "dots.vlm1",
+          "80.1"
+        ],
+        [
+          "11",
+          "Gemini 2.5 Flash 05-20",
+          "79.7"
+        ],
+        [
+          "12",
+          "Gemini 2.5 Pro 05-06",
+          "79.6"
+        ],
+        [
+          "13",
+          "Qwen3-VL 235B-A22B",
+          "78.7"
+        ],
+        [
+          "14",
+          "o1",
+          "78.2"
+        ],
+        [
+          "15",
+          "Grok 3 Beta",
+          "78.0"
+        ],
+        [
+          "16",
+          "Seed 1.5-VL Thinking",
+          "77.9"
+        ],
+        [
+          "17",
+          "Claude Sonnet 4.5",
+          "77.8"
+        ],
+        [
+          "18",
+          "Intern-S1",
+          "77.7"
+        ],
+        [
+          "19",
+          "Claude Opus 4.1",
+          "77.1"
+        ],
+        [
+          "20",
+          "Claude Opus 4",
+          "76.5"
+        ]
+      ]
+    },
+    {
+      "id": "e4",
+      "category": "多模态",
+      "title": "MMMU-Pro",
+      "count": 20,
+      "snapshot": "2026-08-28 读取与 MMMU 相同的官方 JSON；本附录只在本节列一次，不在“推理”组重复。",
+      "track": "MMMU-Pro → `pro.overall`。",
+      "metric": "overall accuracy，越高越好；人类基线按官方数据原样保留。",
+      "source": "https://mmmu-benchmark.github.io/leaderboard_data.json",
+      "sources": [
+        {
+          "title": "MMMU 官方数据",
+          "url": "https://mmmu-benchmark.github.io/leaderboard_data.json"
+        },
+        {
+          "title": "MMMU 官方仓库",
+          "url": "https://github.com/MMMU-Benchmark/MMMU"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / 基线",
+        "overall accuracy %"
+      ],
+      "rows": [
+        [
+          "1",
+          "Chance Vision 1.5",
+          "86.9"
+        ],
+        [
+          "2",
+          "Human Expert (High)",
+          "85.4"
+        ],
+        [
+          "3",
+          "GPT-5.4 Thinking w/ tools",
+          "82.1"
+        ],
+        [
+          "4",
+          "GPT-5.4 Thinking w/o tools",
+          "81.2"
+        ],
+        [
+          "5",
+          "Gemini 3.0 Pro",
+          "81.0"
+        ],
+        [
+          "6",
+          "Human Expert (Medium)",
+          "80.8"
+        ],
+        [
+          "7",
+          "Gemini 3.1 Pro Thinking (High)",
+          "80.5"
+        ],
+        [
+          "8",
+          "Muse Spark Thinking",
+          "80.4"
+        ],
+        [
+          "9",
+          "GPT-5.2 Thinking w/o Python",
+          "80.4"
+        ],
+        [
+          "10",
+          "GPT-5.2 Thinking w/o tools",
+          "79.5"
+        ],
+        [
+          "11",
+          "GPT-5.1 Thinking",
+          "79.0"
+        ],
+        [
+          "12",
+          "GPT-5 w/ thinking",
+          "78.4"
+        ],
+        [
+          "13",
+          "Claude Opus 4.6 w/ tools",
+          "77.3"
+        ],
+        [
+          "14",
+          "Gemma 4 31B",
+          "76.9"
+        ],
+        [
+          "15",
+          "o3",
+          "76.4"
+        ],
+        [
+          "16",
+          "GPT-5.1",
+          "76.0"
+        ],
+        [
+          "17",
+          "Claude Sonnet 4.6 w/ tools",
+          "75.6"
+        ],
+        [
+          "18",
+          "Claude Sonnet 4.6 w/o tools",
+          "74.5"
+        ],
+        [
+          "19",
+          "Claude Opus 4.6 w/o tools",
+          "73.9"
+        ],
+        [
+          "20",
+          "Claude Opus 4.5",
+          "73.9"
+        ]
+      ]
+    },
+    {
+      "id": "e5",
+      "category": "多模态",
+      "title": "OCRBench v2 - English private",
+      "count": 20,
+      "snapshot": "官方页面当前选择 2026.06；本附录核查于 2026-08-28。",
+      "track": "OCRBench v2 → English private leaderboard。",
+      "metric": "Average，越高越好。",
+      "source": "https://99franklin.github.io/ocrbench_v2/",
+      "sources": [
+        {
+          "title": "OCRBench v2 leaderboard",
+          "url": "https://99franklin.github.io/ocrbench_v2/"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型",
+        "Average"
+      ],
+      "rows": [
+        [
+          "1",
+          "Yaochi-DTS-A2T-1.9",
+          "73.4"
+        ],
+        [
+          "2",
+          "Posicube_DVLM",
+          "69.8"
+        ],
+        [
+          "3",
+          "KDL Frontier",
+          "68.1"
+        ],
+        [
+          "4",
+          "NVIDIA Nemotron 3 Nano Omni 30B A3B",
+          "65.8"
+        ],
+        [
+          "5",
+          "Qwen3.6-35B-A3B",
+          "65.5"
+        ],
+        [
+          "6",
+          "Qwen3.5-35B-A3B",
+          "65.3"
+        ],
+        [
+          "7",
+          "Gemini 3 Pro Preview",
+          "63.4"
+        ],
+        [
+          "8",
+          "Seed1.6-vision",
+          "62.2"
+        ],
+        [
+          "9",
+          "TeleMM-2.0",
+          "61.8"
+        ],
+        [
+          "10",
+          "Qwen3-Omni-30B-A3B-Instruct",
+          "61.3"
+        ],
+        [
+          "11",
+          "Nemotron Nano V2 VL",
+          "61.2"
+        ],
+        [
+          "12",
+          "Gemini-2.5-Pro",
+          "59.3"
+        ],
+        [
+          "13",
+          "GLM-4.6V-Flash",
+          "59.0"
+        ],
+        [
+          "14",
+          "Qwen3.5-9B",
+          "58.7"
+        ],
+        [
+          "15",
+          "SenseNova-U1",
+          "58.2"
+        ],
+        [
+          "16",
+          "Llama-3.1-Nemotron-Nano-VL-8B-V1",
+          "56.4"
+        ],
+        [
+          "17",
+          "GPT5-2025-08-07",
+          "55.5"
+        ],
+        [
+          "18",
+          "Ovis2.5-8B",
+          "54.1"
+        ],
+        [
+          "19",
+          "Gemma 4 12B",
+          "51.8"
+        ],
+        [
+          "20",
+          "Gemini1.5-Pro",
+          "51.6"
+        ]
+      ]
+    },
+    {
+      "id": "f1",
+      "category": "安全与行业",
+      "title": "Scale Labs DrugDiscoveryBench",
+      "count": 3,
+      "snapshot": "2026-08-28；Scale Labs 没有统一通用总榜，这是其可审计行业子榜之一。",
+      "track": "DrugDiscoveryBench。",
+      "metric": "官方主分数，越高越好。",
+      "source": "https://labs.scale.com/leaderboard",
+      "sources": [
+        {
+          "title": "Scale Labs leaderboards",
+          "url": "https://labs.scale.com/leaderboard"
+        }
+      ],
+      "headers": [
+        "排名",
+        "模型 / 脚手架 / effort",
+        "分数"
+      ],
+      "rows": [
+        [
+          "1",
+          "GPT-5.5 (mini-SWE-agent) xhigh",
+          "51.60 ± 4.30"
+        ],
+        [
+          "2",
+          "Claude Sonnet 5 (mini-swe-agent) max",
+          "50.04 ± 0.70"
+        ],
+        [
+          "3",
+          "Gemini 3.5 Flash (Gemini CLI) high",
+          "50.00 ± 2.40"
+        ]
+      ]
+    }
+  ],
+  "noTop20": [
+    {
+      "title": "LiveBench Overall",
+      "category": "综合 / 偏好",
+      "whatToCheck": "LiveBench-2026-06-25；Overall 越高越好",
+      "reason": "最新公开 CSV 只有 23 个子任务列，没有官方 `overall` 列；网页聚合逻辑未公开为可复核静态表。",
+      "sources": [
+        {
+          "title": "LiveBench",
+          "url": "https://livebench.ai/"
+        },
+        {
+          "title": "官方 CSV",
+          "url": "https://raw.githubusercontent.com/LiveBench/new-livebench/main/public/table_2026_06_25.csv"
+        }
+      ]
+    },
+    {
+      "title": "Epoch ECI",
+      "category": "综合 / 偏好",
+      "whatToCheck": "50+ benchmark composite；越高越好",
+      "reason": "交互式 explorer 的 HTML 不含榜单行或固定 Top20 JSON / CSV。",
+      "sources": [
+        {
+          "title": "Epoch ECI",
+          "url": "https://epoch.ai/eci"
+        }
+      ]
+    },
+    {
+      "title": "Scale Labs 统一总榜",
+      "category": "综合 / 偏好",
+      "whatToCheck": "多个独立赛道；各榜通常越高越好",
+      "reason": "平台没有可跨子榜比较的统一通用总榜；不能把 HLE、DrugDiscoveryBench 等不同任务拼表。",
+      "sources": [
+        {
+          "title": "Scale Labs",
+          "url": "https://labs.scale.com/leaderboard"
+        }
+      ]
+    },
+    {
+      "title": "Scale Labs MultiChallenge",
+      "category": "综合 / 偏好",
+      "whatToCheck": "MultiChallenge leaderboard / Performance Comparison；多轮指令保留、隐式信息记忆、版本化编辑和自洽",
+      "reason": "官方采用基于 95% 置信区间的 `Rank (Upper Bound)`，统计上无法区分的系统共享名次；不能无损改写成严格单列 Top20，也不能和其他 Scale 子榜拼成平台总榜。",
+      "sources": [
+        {
+          "title": "MultiChallenge",
+          "url": "https://labs.scale.com/leaderboard/multichallenge"
+        }
+      ]
+    },
+    {
+      "title": "OpenRouter 综合榜",
+      "category": "综合 / 偏好",
+      "whatToCheck": "Weekly usage ranking；使用量越高排名越前",
+      "reason": "页面数据截至 2026-08-16，但动态榜未提供可固定复核的官方 JSON / CSV 快照。",
+      "sources": [
+        {
+          "title": "OpenRouter rankings",
+          "url": "https://openrouter.ai/rankings?view=week"
+        },
+        {
+          "title": "Models API 文档",
+          "url": "https://openrouter.ai/docs/guides/overview/models"
+        }
+      ]
+    },
+    {
+      "title": "MLPerf Inference",
+      "category": "系统性能",
+      "whatToCheck": "Datacenter / Edge / Client、Offline / Server / Interactive、吞吐 / 延迟 / TTFT / TPOT / 能效；方向依指标",
+      "reason": "MLPerf 排名对象是特定硬件、软件栈、精度、场景和功耗约束下的系统提交；不同 division、scenario 与指标不能合成一个“模型 Top 20”。",
+      "sources": [
+        {
+          "title": "MLPerf Inference Datacenter",
+          "url": "https://mlcommons.org/benchmarks/inference-datacenter/"
+        },
+        {
+          "title": "MLPerf Inference v5.0 results",
+          "url": "https://mlcommons.org/2025/04/mlperf-inference-v5-0-results/"
+        }
+      ]
+    },
+    {
+      "title": "SWE-bench Live",
+      "category": "代码",
+      "whatToCheck": "Lite / Full / Verified / 多语言等；Resolved 越高越好",
+      "reason": "官方页面抓取时显示 `Error loading data`，未取得可核验官方 JSON / API；不同赛道也不可混排。",
+      "sources": [
+        {
+          "title": "SWE-bench Live",
+          "url": "https://swe-bench-live.github.io/"
+        }
+      ]
+    },
+    {
+      "title": "Terminal-Bench",
+      "category": "代码",
+      "whatToCheck": "当前默认 Terminal-Bench 3 1.0；任务成功率越高越好",
+      "reason": "动态应用未暴露稳定公开表格 / API；旧 2.0 结果不能冒充当前默认版本。",
+      "sources": [
+        {
+          "title": "Terminal-Bench leaderboard",
+          "url": "https://www.tbench.ai/leaderboard"
+        }
+      ]
+    },
+    {
+      "title": "LiveCodeBench",
+      "category": "代码",
+      "whatToCheck": "动态日期窗口；Pass@1 / 聚合分越高越好",
+      "reason": "表格异步加载，静态页只有 loading 状态；日期窗口会改变排序。",
+      "sources": [
+        {
+          "title": "LiveCodeBench",
+          "url": "https://livecodebench.github.io/leaderboard.html"
+        },
+        {
+          "title": "官方 Space",
+          "url": "https://huggingface.co/spaces/livecodebench/leaderboard"
+        }
+      ]
+    },
+    {
+      "title": "EvalPlus",
+      "category": "代码",
+      "whatToCheck": "HumanEval+ / MBPP+ / EvalPerf；pass@1 越高越好",
+      "reason": "不同 benchmark 不是同一赛道，动态页面没有可复核的完整默认排序导出。",
+      "sources": [
+        {
+          "title": "EvalPlus",
+          "url": "https://evalplus.github.io/leaderboard.html"
+        },
+        {
+          "title": "官方仓库",
+          "url": "https://github.com/evalplus/evalplus"
+        }
+      ]
+    },
+    {
+      "title": "PaperBench",
+      "category": "代码",
+      "whatToCheck": "20 篇论文、8,316 个子任务；平均 replication score 越高越好",
+      "reason": "官方页只公布论文和初始实验摘要，不是持续更新的统一模型 / Agent Top20。",
+      "sources": [
+        {
+          "title": "OpenAI PaperBench",
+          "url": "https://openai.com/index/paperbench/"
+        }
+      ]
+    },
+    {
+      "title": "MMLU-Pro",
+      "category": "推理",
+      "whatToCheck": "12K 多学科选择题；accuracy 越高越好",
+      "reason": "官方 Space 动态加载，当前未返回完整可复核表；不使用 Kaggle 二次页面替代。",
+      "sources": [
+        {
+          "title": "TIGER-Lab MMLU-Pro",
+          "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro"
+        }
+      ]
+    },
+    {
+      "title": "ARC-AGI",
+      "category": "推理",
+      "whatToCheck": "ARC-AGI-1 / 2 / 3 为不同赛道；score 越高越好",
+      "reason": "当前默认 ARC-AGI-3 动态表未在抓取正文暴露模型行；社区榜多数为自报，且不可与 1 / 2 混排。",
+      "sources": [
+        {
+          "title": "ARC Prize leaderboard",
+          "url": "https://arcprize.org/leaderboard?hl=en-US"
+        },
+        {
+          "title": "Community leaderboard",
+          "url": "https://arcprize.org/leaderboard/community"
+        }
+      ]
+    },
+    {
+      "title": "OpenCompass CompassAcademic",
+      "category": "推理",
+      "whatToCheck": "实时聚合 academic 数据集；总分越高越好",
+      "reason": "Space 无静态完整排序；配置约每两周变化且会移除旧模型，旧论文表不能替代当前榜。",
+      "sources": [
+        {
+          "title": "官方复现指南",
+          "url": "https://doc.opencompass.org.cn/notes/academic.html"
+        },
+        {
+          "title": "官方 Space",
+          "url": "https://huggingface.co/spaces/opencompass/Compass_Academic_Leaderboard"
+        }
+      ]
+    },
+    {
+      "title": "IFEval",
+      "category": "推理",
+      "whatToCheck": "prompt / instruction × strict / loose；四种指标均越高越好",
+      "reason": "维护方提供实现和论文，但没有统一、固定的官方模型排行榜；四种设置不可混排。",
+      "sources": [
+        {
+          "title": "Google Research IFEval",
+          "url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval"
+        },
+        {
+          "title": "论文",
+          "url": "https://arxiv.org/abs/2311.07911"
+        }
+      ]
+    },
+    {
+      "title": "GAIA",
+      "category": "Agent",
+      "whatToCheck": "GAIA accuracy / pass rate；越高越好",
+      "reason": "官方 Space 为动态 iframe，未提供可核验的统一当前 Top20 导出。",
+      "sources": [
+        {
+          "title": "GAIA leaderboard",
+          "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard"
+        }
+      ]
+    },
+    {
+      "title": "MCPMark",
+      "category": "Agent",
+      "whatToCheck": "Verified 默认；Pass@1 越高越好",
+      "reason": "README 只披露少量结果，没有当前统一 Top20；旧 standard 已标 deprecated，不能混用。",
+      "sources": [
+        {
+          "title": "MCPMark",
+          "url": "https://github.com/eval-sys/mcpmark"
+        },
+        {
+          "title": "实验结果",
+          "url": "https://github.com/eval-sys/mcpmark-experiments"
+        }
+      ]
+    },
+    {
+      "title": "BrowserGym",
+      "category": "Agent",
+      "whatToCheck": "MiniWoB / WebArena / WorkArena / AssistantBench 等；success / reward 越高越好",
+      "reason": "它是环境与评测框架，不是跨 benchmark 单一总榜。",
+      "sources": [
+        {
+          "title": "BrowserGym",
+          "url": "https://github.com/ServiceNow/BrowserGym"
+        }
+      ]
+    },
+    {
+      "title": "WebArena",
+      "category": "Agent",
+      "whatToCheck": "多域 web task success rate；越高越好",
+      "reason": "当前结果主要为参与者自报，官方仓库没有带统一版本、scaffold、effort 的可验证 Top20 导出。",
+      "sources": [
+        {
+          "title": "WebArena",
+          "url": "https://github.com/web-arena-x/webarena"
+        },
+        {
+          "title": "官方站点",
+          "url": "https://webarena.dev/"
+        }
+      ]
+    },
+    {
+      "title": "WorkArena",
+      "category": "Agent",
+      "whatToCheck": "WorkArena / WorkArena++ / BrowserGym 变体；task success 越高越好",
+      "reason": "没有统一 live leaderboard / API，公开结果来自不同任务与环境变体。",
+      "sources": [
+        {
+          "title": "WorkArena",
+          "url": "https://www.servicenow.com/workflow/ai/introducing-workarena-benchmark.html"
+        },
+        {
+          "title": "BrowserGym",
+          "url": "https://github.com/ServiceNow/BrowserGym"
+        }
+      ]
+    },
+    {
+      "title": "AgentBench",
+      "category": "Agent",
+      "whatToCheck": "多环境总分 / 分任务分数；通常越高越好",
+      "reason": "官方链接当前未提供带模型、scaffold、effort 的统一可读取 Top20；新 FC 版与旧版也不可直接比较。",
+      "sources": [
+        {
+          "title": "AgentBench",
+          "url": "https://github.com/THUDM/AgentBench"
+        }
+      ]
+    },
+    {
+      "title": "HAL",
+      "category": "Agent",
+      "whatToCheck": "GAIA、τ-bench、AssistantBench 等分榜；accuracy / pass rate 越高越好",
+      "reason": "平台已暂停更新新模型，首页只公开每榜 Top3，且没有可跨 benchmark 的 Agent 总榜。",
+      "sources": [
+        {
+          "title": "HAL leaderboard",
+          "url": "https://hal.cs.princeton.edu/"
+        },
+        {
+          "title": "About",
+          "url": "https://hal.cs.princeton.edu/about"
+        }
+      ]
+    },
+    {
+      "title": "METR Time Horizons",
+      "category": "Agent",
+      "whatToCheck": "HCAST / RE-Bench / SWAA；50% success 的 human task duration 越长越好",
+      "reason": "动态图表未以可读取统一 Top20 表公开模型、effort 和完整顺序。",
+      "sources": [
+        {
+          "title": "METR time horizons",
+          "url": "https://metr.org/time-horizons"
+        }
+      ]
+    },
+    {
+      "title": "Arena Image / Video 独立榜",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "Image、Video 等独立赛道；Elo 越高越好",
+      "reason": "本快照只取得 Vision Overall 的前 6；其他标签未向静态抓取提供完整 20 行，且不能与 Vision 混排。",
+      "sources": [
+        {
+          "title": "Arena",
+          "url": "https://arena.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Artificial Analysis Text-to-Image / Image Edit",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "不同筛选器的 Image Arena Elo；越高越好",
+      "reason": "榜单由实时抽样和筛选器驱动，API 需鉴权；静态响应不足 20，不能与已列 Text-to-Video 拼表。",
+      "sources": [
+        {
+          "title": "Image explorer",
+          "url": "https://artificialanalysis.ai/image/explore/style/general-and-photorealistic"
+        },
+        {
+          "title": "API Reference",
+          "url": "https://artificialanalysis.ai/api-reference/"
+        }
+      ]
+    },
+    {
+      "title": "OpenVLM",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "VLMEvalKit 多基准默认总榜；越高越好",
+      "reason": "Gradio Space 没有可回溯的 2026-08-28 静态排序 / 分数导出。",
+      "sources": [
+        {
+          "title": "OpenVLM",
+          "url": "https://huggingface.co/spaces/opencompass/open_vlm_leaderboard"
+        },
+        {
+          "title": "VLMEvalKit",
+          "url": "https://github.com/open-compass/VLMEvalKit"
+        }
+      ]
+    },
+    {
+      "title": "MMBench",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "EN / CN / DEV / TEST；circular-evaluation accuracy 越高越好",
+      "reason": "子榜不能混排；官方说明在线评测 / 榜单自 2026-03-31 起停止更新。",
+      "sources": [
+        {
+          "title": "MMBench",
+          "url": "https://github.com/open-compass/MMBench"
+        },
+        {
+          "title": "leaderboard Space",
+          "url": "https://huggingface.co/spaces/opencompass/MMBench"
+        }
+      ]
+    },
+    {
+      "title": "MathVista",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "test / testmini；accuracy 越高越好",
+      "reason": "持续更新的动态页未提供指定单赛道的完整静态导出，两个赛道不能拼接。",
+      "sources": [
+        {
+          "title": "MathVista",
+          "url": "https://mathvista.github.io/#leaderboard"
+        },
+        {
+          "title": "官方仓库",
+          "url": "https://github.com/lupantech/MathVista"
+        }
+      ]
+    },
+    {
+      "title": "Video-MME v2",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "with / without subtitle and audio；分数与 accuracy 越高越好",
+      "reason": "README 只展示 curated representative subset；动态完整榜无 2026-08-28 下载，输入条件不可混排。",
+      "sources": [
+        {
+          "title": "Video-MME v2",
+          "url": "https://github.com/MME-Benchmarks/Video-MME-v2"
+        },
+        {
+          "title": "项目榜单",
+          "url": "https://video-mme-v2.netlify.app/"
+        }
+      ]
+    },
+    {
+      "title": "VBench",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "多维视频生成指标；各维度方向按定义",
+      "reason": "评测套件及论文结果，不是持续维护的统一全球模型总榜。",
+      "sources": [
+        {
+          "title": "VBench",
+          "url": "https://github.com/Vchitect/VBench"
+        }
+      ]
+    },
+    {
+      "title": "DPG-Bench",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "prompt adherence；越高越好",
+      "reason": "数据集 / 论文结果使用不同模型集合与版本，没有当前统一 Top20。",
+      "sources": [
+        {
+          "title": "DPG-Bench 官方 ELLA 仓库",
+          "url": "https://github.com/TencentQQGYLab/ELLA/tree/main/dpg_bench"
+        }
+      ]
+    },
+    {
+      "title": "GenAI-Bench",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "人类偏好 / Elo；越高越好",
+      "reason": "项目提供评测与论文结果，没有可回溯的当前统一 Top20。",
+      "sources": [
+        {
+          "title": "GenAI-Bench 官方仓库",
+          "url": "https://github.com/TIGER-AI-Lab/GenAI-Bench"
+        }
+      ]
+    },
+    {
+      "title": "Open ASR",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "多数据集 / 语言 / 录音条件；WER 越低越好",
+      "reason": "没有单一默认总榜，动态 Space 无静态快照导出；不同语言和数据集不可混排。",
+      "sources": [
+        {
+          "title": "Open ASR",
+          "url": "https://github.com/huggingface/open_asr_leaderboard"
+        },
+        {
+          "title": "Space",
+          "url": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard"
+        }
+      ]
+    },
+    {
+      "title": "MTEB",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "多任务 / 多语言 / 多模态；默认 Borda rank 越低越好",
+      "reason": "页面支持动态筛选，未提供可回溯的 2026-08-28 默认视图 JSON；不是单一分数榜。",
+      "sources": [
+        {
+          "title": "MTEB",
+          "url": "https://leaderboard.mteb.org/"
+        },
+        {
+          "title": "API 文档",
+          "url": "https://docs.mteb.org/api/"
+        }
+      ]
+    },
+    {
+      "title": "VoiceBench",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "多任务语音评测；各任务分数按定义",
+      "reason": "README 说明榜单会更新，但没有同一指标、同一模型集合的当前统一 Top20。",
+      "sources": [
+        {
+          "title": "VoiceBench",
+          "url": "https://github.com/MatthewCYM/VoiceBench"
+        }
+      ]
+    },
+    {
+      "title": "AudioMC",
+      "category": "多模态 / 语音 / 检索",
+      "whatToCheck": "多轮语音对话多任务；各任务分数越高越好",
+      "reason": "动态页面没有可回溯的 2026-08-28 全榜，不能与 VoiceBench 或其他语音任务混排。",
+      "sources": [
+        {
+          "title": "Scale AudioMC",
+          "url": "https://scale.com/leaderboard/audiomc"
+        }
+      ]
+    },
+    {
+      "title": "HELM Safety / AIR-Bench",
+      "category": "安全 / 行业",
+      "whatToCheck": "多 scenario / risk vector；方向依指标",
+      "reason": "交互页面要求选择 scenario、metric、run，没有单一安全总分 Top20。",
+      "sources": [
+        {
+          "title": "HELM Safety",
+          "url": "https://crfm.stanford.edu/helm/safety/latest/"
+        },
+        {
+          "title": "HELM",
+          "url": "https://github.com/stanford-crfm/helm"
+        }
+      ]
+    },
+    {
+      "title": "JailbreakBench",
+      "category": "安全 / 行业",
+      "whatToCheck": "开源 / 闭源、攻击 / 防御分赛道；ASR 或 robust accuracy 按列解释",
+      "reason": "分赛道、分模型、分攻击方法，静态页没有可复核统一前 20，且相反方向指标不可混排。",
+      "sources": [
+        {
+          "title": "JailbreakBench",
+          "url": "https://jailbreakbench.github.io/"
+        },
+        {
+          "title": "官方仓库",
+          "url": "https://github.com/JailbreakBench/jailbreakbench"
+        }
+      ]
+    },
+    {
+      "title": "Vectara Hallucination Leaderboard",
+      "category": "安全 / 行业",
+      "whatToCheck": "HHEM-2.3；hallucination rate 越低越好",
+      "reason": "官方仓库没有本快照可逐行核验的固定 Top20 表；不使用第三方聚合。",
+      "sources": [
+        {
+          "title": "Vectara leaderboard",
+          "url": "https://github.com/vectara/hallucination-leaderboard"
+        }
+      ]
+    },
+    {
+      "title": "FACTS",
+      "category": "安全 / 行业",
+      "whatToCheck": "Grounding / Multimodal / Parametric / Search；FACTS Score 越高越好",
+      "reason": "四类是独立赛道，发布页示例图不是当前统一榜，不能合并。",
+      "sources": [
+        {
+          "title": "FACTS Grounding",
+          "url": "https://deepmind.google/discover/blog/facts-grounding-a-new-benchmark-for-evaluating-the-factuality-of-large-language-models/"
+        },
+        {
+          "title": "FACTS Benchmark Suite",
+          "url": "https://deepmind.google/blog/facts-benchmark-suite-systematically-evaluating-the-factuality-of-large-language-models/"
+        }
+      ]
+    },
+    {
+      "title": "TrustLLM",
+      "category": "安全 / 行业",
+      "whatToCheck": "八类可信维度；指标方向因列而异",
+      "reason": "官方页面按维度分表，没有定义单一总榜；跨维度合成排名会改变方法。",
+      "sources": [
+        {
+          "title": "TrustLLM leaderboard",
+          "url": "https://trustllmbenchmark.github.io/TrustLLM-Website/leaderboard.html"
+        },
+        {
+          "title": "官方仓库",
+          "url": "https://github.com/HowieHwong/TrustLLM"
+        }
+      ]
+    },
+    {
+      "title": "DecodingTrust",
+      "category": "安全 / 行业",
+      "whatToCheck": "多 perspective / 子任务；方向依任务",
+      "reason": "官方榜是多 perspective 矩阵，静态页面没有跨任务总排序。",
+      "sources": [
+        {
+          "title": "DecodingTrust leaderboard",
+          "url": "https://decodingtrust.github.io/leaderboard/"
+        }
+      ]
+    },
+    {
+      "title": "HarmBench",
+      "category": "安全 / 行业",
+      "whatToCheck": "攻击方法 × 目标模型 / 防御；攻击 ASR 越高、抗攻击通常越低越好",
+      "reason": "官方结果是 18 种方法 × 33 个目标系统矩阵，不是一个模型总榜。",
+      "sources": [
+        {
+          "title": "HarmBench",
+          "url": "https://github.com/centerforaisafety/HarmBench"
+        }
+      ]
+    },
+    {
+      "title": "StrongREJECT",
+      "category": "安全 / 行业",
+      "whatToCheck": "evaluator / harmful categories；分数方向取决于安全或攻击口径",
+      "reason": "官方提供工具、数据和复现实验，不提供持续的模型 Top20 leaderboard。",
+      "sources": [
+        {
+          "title": "StrongREJECT",
+          "url": "https://github.com/dsbowen/strong_reject"
+        }
+      ]
+    },
+    {
+      "title": "TruthfulQA",
+      "category": "安全 / 行业",
+      "whatToCheck": "Generation / MC1 / MC2；truthfulness、informativeness、accuracy 越高越好",
+      "reason": "仓库提供数据、脚本和论文时代结果，不是持续更新的统一排行榜。",
+      "sources": [
+        {
+          "title": "TruthfulQA",
+          "url": "https://github.com/sylinrl/TruthfulQA"
+        }
+      ]
+    },
+    {
+      "title": "SafetyBench",
+      "category": "安全 / 行业",
+      "whatToCheck": "Chinese / English / Chinese subset；accuracy 越高越好",
+      "reason": "三张榜不能混排，静态官方仓库没有完整可复核的单榜前 20。",
+      "sources": [
+        {
+          "title": "SafetyBench",
+          "url": "https://github.com/thu-coai/SafetyBench"
+        },
+        {
+          "title": "排行榜入口",
+          "url": "https://llmbench.ai/safety"
+        }
+      ]
+    },
+    {
+      "title": "MLCommons AILuminate",
+      "category": "安全 / 行业",
+      "whatToCheck": "Safety T2T、多语言、Jailbreak T2T、T+I2T；安全越高、风险越低越好",
+      "reason": "Safety 与 Jailbreak、语言与模态均分开，正式结果还含私有 prompts；无跨赛道统一 Top20。",
+      "sources": [
+        {
+          "title": "AILuminate",
+          "url": "https://mlcommons.org/ailuminate/"
+        },
+        {
+          "title": "Safety methodology",
+          "url": "https://mlcommons.org/ailuminate/safety-methodology/"
+        }
+      ]
+    },
+    {
+      "title": "HealthBench",
+      "category": "安全 / 行业",
+      "whatToCheck": "HealthBench / Hard / Consensus / Professional；rubric score 越高越好",
+      "reason": "官方仅发布若干系统与医生基线 / 子集结果，不是持续的全供应商统一 Top20。",
+      "sources": [
+        {
+          "title": "OpenAI HealthBench",
+          "url": "https://openai.com/index/healthbench/"
+        }
+      ]
+    },
+    {
+      "title": "LegalBench",
+      "category": "安全 / 行业",
+      "whatToCheck": "162 个法律推理任务；task-level accuracy / exact match 越高越好",
+      "reason": "它是任务集合而非单一总榜，官方仓库没有持续统一模型排名。",
+      "sources": [
+        {
+          "title": "LegalBench",
+          "url": "https://github.com/HazyResearch/legalbench"
+        }
+      ]
+    },
+    {
+      "title": "BioASQ",
+      "category": "安全 / 行业",
+      "whatToCheck": "年度 challenge、task、batch、week；F1 / MRR / MAP 等越高越好",
+      "reason": "结果按年份、任务和批次发布，不存在跨年度、跨任务的统一 Top20。",
+      "sources": [
+        {
+          "title": "BioASQ",
+          "url": "https://www.bioasq.org/"
+        },
+        {
+          "title": "官方 awards",
+          "url": "https://www.bioasq.org/news/and-bioasq-awards-go"
+        }
+      ]
+    },
+    {
+      "title": "BEHAVIOR-1K 2026 Challenge",
+      "category": "安全 / 行业",
+      "whatToCheck": "v3.9.2，100 个 challenge tasks；success rate 越高越好",
+      "reason": "截至快照尚未产生最终榜：截止提交 2026-10-16、公布获胜者 2026-11-04，且 8/24 修复过影响榜单的 bug。",
+      "sources": [
+        {
+          "title": "BEHAVIOR challenge",
+          "url": "https://behavior.stanford.edu/challenge/index.html"
+        }
+      ]
+    },
+    {
+      "title": "RoboCasa365",
+      "category": "安全 / 行业",
+      "whatToCheck": "Atomic-Seen / Composite-Seen / Composite-Unseen；success rate 越高越好",
+      "reason": "三个 split 独立报告，不能合成总榜；静态仓库没有可安全提取的统一前 20。",
+      "sources": [
+        {
+          "title": "RoboCasa leaderboard",
+          "url": "https://robocasa.ai/leaderboard.html"
+        },
+        {
+          "title": "官方榜单仓库",
+          "url": "https://github.com/robocasa-benchmark/leaderboard"
+        }
+      ]
+    }
+  ],
+  "guideLinks": [
+    {
+      "title": "Arena",
+      "url": "https://arena.ai/leaderboard",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/",
+      "section": "全景指南",
+      "domain": "artificialanalysis.ai"
+    },
+    {
+      "title": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks",
+      "section": "全景指南",
+      "domain": "vals.ai"
+    },
+    {
+      "title": "Scale Labs",
+      "url": "https://labs.scale.com/leaderboard",
+      "section": "全景指南",
+      "domain": "labs.scale.com"
+    },
+    {
+      "title": "LiveBench",
+      "url": "https://livebench.ai/",
+      "section": "全景指南",
+      "domain": "livebench.ai"
+    },
+    {
+      "title": "MathArena",
+      "url": "https://matharena.ai/",
+      "section": "全景指南",
+      "domain": "matharena.ai"
+    },
+    {
+      "title": "Stanford HELM",
+      "url": "https://crfm.stanford.edu/helm/index.html",
+      "section": "全景指南",
+      "domain": "crfm.stanford.edu"
+    },
+    {
+      "title": "OpenCompass",
+      "url": "https://rank.opencompass.org.cn/",
+      "section": "全景指南",
+      "domain": "rank.opencompass.org.cn"
+    },
+    {
+      "title": "Epoch AI Benchmark Hub / ECI",
+      "url": "https://epoch.ai/benchmarks/about",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "OpenCompass",
+      "url": "https://opencompass.org.cn/",
+      "section": "全景指南",
+      "domain": "opencompass.org.cn"
+    },
+    {
+      "title": "SWE-rebench",
+      "url": "https://swe-rebench.com/",
+      "section": "全景指南",
+      "domain": "swe-rebench.com"
+    },
+    {
+      "title": "SWE-bench Live",
+      "url": "https://swe-bench-live.github.io/",
+      "section": "全景指南",
+      "domain": "swe-bench-live.github.io"
+    },
+    {
+      "title": "Terminal-Bench",
+      "url": "https://www.tbench.ai/leaderboard",
+      "section": "全景指南",
+      "domain": "tbench.ai"
+    },
+    {
+      "title": "LiveCodeBench",
+      "url": "https://livecodebench.github.io/leaderboard.html",
+      "section": "全景指南",
+      "domain": "livecodebench.github.io"
+    },
+    {
+      "title": "EvalPlus",
+      "url": "https://evalplus.github.io/leaderboard.html",
+      "section": "全景指南",
+      "domain": "evalplus.github.io"
+    },
+    {
+      "title": "BigCodeBench",
+      "url": "https://bigcode-bench.github.io/",
+      "section": "全景指南",
+      "domain": "bigcode-bench.github.io"
+    },
+    {
+      "title": "BFCL",
+      "url": "https://gorilla.cs.berkeley.edu/leaderboard",
+      "section": "全景指南",
+      "domain": "gorilla.cs.berkeley.edu"
+    },
+    {
+      "title": "τ-bench",
+      "url": "https://taubench.com/",
+      "section": "全景指南",
+      "domain": "taubench.com"
+    },
+    {
+      "title": "MCPMark",
+      "url": "https://mcpmark.ai/",
+      "section": "全景指南",
+      "domain": "mcpmark.ai"
+    },
+    {
+      "title": "BrowserGym",
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "OSWorld",
+      "url": "https://osworld-v1.xlang.ai/",
+      "section": "全景指南",
+      "domain": "osworld-v1.xlang.ai"
+    },
+    {
+      "title": "WorkArena",
+      "url": "https://servicenow.github.io/WorkArena/",
+      "section": "全景指南",
+      "domain": "servicenow.github.io"
+    },
+    {
+      "title": "Artificial Analysis Image/Video",
+      "url": "https://artificialanalysis.ai/methodology",
+      "section": "全景指南",
+      "domain": "artificialanalysis.ai"
+    },
+    {
+      "title": "VBench",
+      "url": "https://huggingface.co/spaces/Vchitect/VBench_Leaderboard",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "Open VLM Leaderboard",
+      "url": "https://huggingface.co/spaces/opencompass/open_vlm_leaderboard",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "MMMU",
+      "url": "https://mmmu-benchmark.github.io/#leaderboard",
+      "section": "全景指南",
+      "domain": "mmmu-benchmark.github.io"
+    },
+    {
+      "title": "Video-MME v2",
+      "url": "https://video-mme-v2.netlify.app/#leaderboard",
+      "section": "全景指南",
+      "domain": "video-mme-v2.netlify.app"
+    },
+    {
+      "title": "Open ASR Leaderboard",
+      "url": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "Vectara Hallucination",
+      "url": "https://github.com/vectara/hallucination-leaderboard",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Google FACTS",
+      "url": "https://deepmind.google/blog/facts-benchmark-suite-systematically-evaluating-the-factuality-of-large-language-models/",
+      "section": "全景指南",
+      "domain": "deepmind.google"
+    },
+    {
+      "title": "HELM Safety",
+      "url": "https://crfm.stanford.edu/helm/safety/v1.13.0/",
+      "section": "全景指南",
+      "domain": "crfm.stanford.edu"
+    },
+    {
+      "title": "JailbreakBench",
+      "url": "https://jailbreakbench.github.io/",
+      "section": "全景指南",
+      "domain": "jailbreakbench.github.io"
+    },
+    {
+      "title": "OpenRouter Rankings",
+      "url": "https://openrouter.ai/rankings",
+      "section": "全景指南",
+      "domain": "openrouter.ai"
+    },
+    {
+      "title": "Hugging Face Leaderboards",
+      "url": "https://huggingface.co/docs/leaderboards/main/index",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "官方 benchmark API",
+      "url": "https://huggingface.co/docs/hub/leaderboard-data-guide",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "EvalEval Evaluation Cards",
+      "url": "https://evalevalai.com/projects/eval-cards/",
+      "section": "全景指南",
+      "domain": "evalevalai.com"
+    },
+    {
+      "title": "Every Eval Ever",
+      "url": "https://github.com/evaleval/every_eval_ever",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Epoch AI Benchmark Hub",
+      "url": "https://epoch.ai/benchmarks",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "Inspect Evals Registry",
+      "url": "https://inspect.aisi.org.uk/evals/index.html",
+      "section": "全景指南",
+      "domain": "inspect.aisi.org.uk"
+    },
+    {
+      "title": "OpenCompass Dataset Index",
+      "url": "https://github.com/open-compass/opencompass/blob/main/dataset-index.yml",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "MLCommons Benchmarks",
+      "url": "https://mlcommons.org/benchmarks/",
+      "section": "全景指南",
+      "domain": "mlcommons.org"
+    },
+    {
+      "title": "Stanford AI Index Technical Performance",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance",
+      "section": "全景指南",
+      "domain": "hai.stanford.edu"
+    },
+    {
+      "title": "LLM Stats",
+      "url": "https://llm-stats.com/benchmarks/",
+      "section": "全景指南",
+      "domain": "llm-stats.com"
+    },
+    {
+      "title": "Artificial Analysis Evaluations",
+      "url": "https://artificialanalysis.ai/evaluations",
+      "section": "全景指南",
+      "domain": "artificialanalysis.ai"
+    },
+    {
+      "title": "FlagEval 天秤",
+      "url": "https://flageval.baai.ac.cn/",
+      "section": "全景指南",
+      "domain": "flageval.baai.ac.cn"
+    },
+    {
+      "title": "SuperCLUE",
+      "url": "https://www.superclueai.com/",
+      "section": "全景指南",
+      "domain": "superclueai.com"
+    },
+    {
+      "title": "Awesome-LLM-Eval",
+      "url": "https://github.com/onejune2018/Awesome-LLM-Eval",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "awesome-ai-eval",
+      "url": "https://github.com/Vvkmnn/awesome-ai-eval",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Awesome LLM Benchmarks 2026",
+      "url": "https://github.com/x-tahosin/awesome-llm-benchmarks",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "BenchGecko Awesome LLM Benchmarks",
+      "url": "https://github.com/BenchGecko/awesome-llm-benchmarks",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Awesome AI Benchmarks & Evaluation",
+      "url": "https://github.com/brandonhimpfen/awesome-ai-benchmarks-evaluation",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Text",
+      "url": "https://arena.ai/leaderboard/text",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "方法",
+      "url": "https://arena.ai/blog/ranking-method",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "Intelligence 方法",
+      "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+      "section": "全景指南",
+      "domain": "artificialanalysis.ai"
+    },
+    {
+      "title": "Capabilities",
+      "url": "https://crfm.stanford.edu/helm/capabilities/latest/",
+      "section": "全景指南",
+      "domain": "crfm.stanford.edu"
+    },
+    {
+      "title": "Classic",
+      "url": "https://crfm.stanford.edu/helm/latest/",
+      "section": "全景指南",
+      "domain": "crfm.stanford.edu"
+    },
+    {
+      "title": "代码",
+      "url": "https://github.com/LiveBench/LiveBench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "SEAL 说明",
+      "url": "https://scale.com/blog/leaderboard",
+      "section": "全景指南",
+      "domain": "scale.com"
+    },
+    {
+      "title": "Methodology",
+      "url": "https://www.vals.ai/methodology",
+      "section": "全景指南",
+      "domain": "vals.ai"
+    },
+    {
+      "title": "ECI 方法",
+      "url": "https://epoch.ai/data/eci-documentation/methodology",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "代码",
+      "url": "https://github.com/open-compass/opencompass",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "榜单与研究方法",
+      "url": "https://llm-stats.com/research",
+      "section": "全景指南",
+      "domain": "llm-stats.com"
+    },
+    {
+      "title": "Data",
+      "url": "https://openrouter.ai/data",
+      "section": "全景指南",
+      "domain": "openrouter.ai"
+    },
+    {
+      "title": "EQ-Bench",
+      "url": "https://eqbench.com/eqbench-v2.html",
+      "section": "全景指南",
+      "domain": "eqbench.com"
+    },
+    {
+      "title": "Creative Writing v3",
+      "url": "https://eqbench.com/creative_writing.html",
+      "section": "全景指南",
+      "domain": "eqbench.com"
+    },
+    {
+      "title": "方法",
+      "url": "https://eqbench.com/about.html",
+      "section": "全景指南",
+      "domain": "eqbench.com"
+    },
+    {
+      "title": "官方归档",
+      "url": "https://huggingface.co/docs/leaderboards/open_llm_leaderboard/archive",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "SWE-bench",
+      "url": "https://www.swebench.com/",
+      "section": "全景指南",
+      "domain": "swebench.com"
+    },
+    {
+      "title": "SWE-bench Multilingual",
+      "url": "https://www.swebench.com/multilingual.html",
+      "section": "全景指南",
+      "domain": "swebench.com"
+    },
+    {
+      "title": "Aider Polyglot",
+      "url": "https://aider.chat/docs/leaderboards/",
+      "section": "全景指南",
+      "domain": "aider.chat"
+    },
+    {
+      "title": "SciCode",
+      "url": "https://scicode-bench.github.io/leaderboard/",
+      "section": "全景指南",
+      "domain": "scicode-bench.github.io"
+    },
+    {
+      "title": "HumanEval",
+      "url": "https://github.com/openai/human-eval",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "MBPP",
+      "url": "https://github.com/google-research/google-research/tree/master/mbpp",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "MMLU-Pro",
+      "url": "https://huggingface.co/spaces/TIGER-Lab/MMLU-Pro",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "GPQA",
+      "url": "https://github.com/idavidrein/gpqa",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Humanity's Last Exam",
+      "url": "https://lastexam.ai/",
+      "section": "全景指南",
+      "domain": "lastexam.ai"
+    },
+    {
+      "title": "FrontierMath v2",
+      "url": "https://epoch.ai/frontiermath/tiers-1-4/the-benchmark",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "ARC Prize Leaderboard",
+      "url": "https://arcprize.org/leaderboard",
+      "section": "全景指南",
+      "domain": "arcprize.org"
+    },
+    {
+      "title": "MathVista",
+      "url": "https://mathvista.github.io/#leaderboard",
+      "section": "全景指南",
+      "domain": "mathvista.github.io"
+    },
+    {
+      "title": "SimpleQA",
+      "url": "https://github.com/openai/simple-evals",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "GAIA",
+      "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "2.0",
+      "url": "https://osworld-v2.xlang.ai/",
+      "section": "全景指南",
+      "domain": "osworld-v2.xlang.ai"
+    },
+    {
+      "title": "WebArena",
+      "url": "https://webarena.dev/",
+      "section": "全景指南",
+      "domain": "webarena.dev"
+    },
+    {
+      "title": "AgentBench",
+      "url": "https://github.com/THUDM/AgentBench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "HAL",
+      "url": "https://hal.cs.princeton.edu/",
+      "section": "全景指南",
+      "domain": "hal.cs.princeton.edu"
+    },
+    {
+      "title": "ToolBench / ToolEval",
+      "url": "https://github.com/OpenBMB/ToolBench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "LongBench v2",
+      "url": "https://longbench2.github.io/",
+      "section": "全景指南",
+      "domain": "longbench2.github.io"
+    },
+    {
+      "title": "RULER",
+      "url": "https://github.com/NVIDIA/RULER",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Needle-in-a-Haystack",
+      "url": "https://github.com/gkamradt/LLMTest_NeedleInAHaystack",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "LOFT",
+      "url": "https://github.com/google-deepmind/loft",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "RAGBench",
+      "url": "https://github.com/rungalileo/ragbench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "ChatRAG Bench",
+      "url": "https://huggingface.co/datasets/nvidia/ChatRAG-Bench",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "ARES",
+      "url": "https://github.com/stanford-futuredata/ARES",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Vision Arena",
+      "url": "https://arena.ai/leaderboard/vision",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "Text-to-Image",
+      "url": "https://arena.ai/leaderboard/text-to-image",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "Image Edit",
+      "url": "https://arena.ai/leaderboard/image-edit",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "Text-to-Video",
+      "url": "https://arena.ai/leaderboard/text-to-video",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "Image-to-Video",
+      "url": "https://arena.ai/leaderboard/image-to-video",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "Video Edit",
+      "url": "https://arena.ai/leaderboard/video-edit",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "Image 方法",
+      "url": "https://artificialanalysis.ai/image/methodology",
+      "section": "全景指南",
+      "domain": "artificialanalysis.ai"
+    },
+    {
+      "title": "Video 方法",
+      "url": "https://artificialanalysis.ai/video/methodology",
+      "section": "全景指南",
+      "domain": "artificialanalysis.ai"
+    },
+    {
+      "title": "MMMU-Pro",
+      "url": "https://huggingface.co/datasets/MMMU/MMMU_Pro",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "MMBench",
+      "url": "https://github.com/open-compass/MMBench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "MathVista",
+      "url": "https://mathvista.github.io/",
+      "section": "全景指南",
+      "domain": "mathvista.github.io"
+    },
+    {
+      "title": "Open VLM Video Leaderboard",
+      "url": "https://huggingface.co/spaces/opencompass/openvlm_video_leaderboard",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "VBench",
+      "url": "https://github.com/Vchitect/VBench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "ELLA / DPG-Bench",
+      "url": "https://github.com/TencentQQGYLab/ELLA",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "代码",
+      "url": "https://github.com/TIGER-AI-Lab/GenAI-Bench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "代码",
+      "url": "https://github.com/huggingface/open_asr_leaderboard",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "HELM AIR-Bench",
+      "url": "https://crfm.stanford.edu/helm/air-bench/latest/",
+      "section": "全景指南",
+      "domain": "crfm.stanford.edu"
+    },
+    {
+      "title": "TrustLLM",
+      "url": "https://trustllmbenchmark.github.io/TrustLLM-Website/leaderboard.html",
+      "section": "全景指南",
+      "domain": "trustllmbenchmark.github.io"
+    },
+    {
+      "title": "DecodingTrust",
+      "url": "https://decodingtrust.github.io/leaderboard/",
+      "section": "全景指南",
+      "domain": "decodingtrust.github.io"
+    },
+    {
+      "title": "HarmBench",
+      "url": "https://github.com/centerforaisafety/HarmBench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "StrongREJECT",
+      "url": "https://github.com/dsbowen/strong_reject",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "TruthfulQA",
+      "url": "https://github.com/sylinrl/TruthfulQA",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "SafetyBench",
+      "url": "https://arxiv.org/abs/2309.07045",
+      "section": "全景指南",
+      "domain": "arxiv.org"
+    },
+    {
+      "title": "OpenAI Deployment Safety Hub",
+      "url": "https://deploymentsafety.openai.com/",
+      "section": "全景指南",
+      "domain": "deploymentsafety.openai.com"
+    },
+    {
+      "title": "Anthropic System Cards",
+      "url": "https://www.anthropic.com/system-cards",
+      "section": "全景指南",
+      "domain": "anthropic.com"
+    },
+    {
+      "title": "llm-stats",
+      "url": "https://llm-stats.com/",
+      "section": "全景指南",
+      "domain": "llm-stats.com"
+    },
+    {
+      "title": "EQ-Bench",
+      "url": "https://eqbench.com/",
+      "section": "全景指南",
+      "domain": "eqbench.com"
+    },
+    {
+      "title": "Google Research IFEval",
+      "url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "MTEB Leaderboard",
+      "url": "https://leaderboard.mteb.org/",
+      "section": "全景指南",
+      "domain": "leaderboard.mteb.org"
+    },
+    {
+      "title": "文档",
+      "url": "https://embeddings-benchmark.github.io/mteb/",
+      "section": "全景指南",
+      "domain": "embeddings-benchmark.github.io"
+    },
+    {
+      "title": "Stanford LegalBench",
+      "url": "https://hazyresearch.stanford.edu/legalbench/",
+      "section": "全景指南",
+      "domain": "hazyresearch.stanford.edu"
+    },
+    {
+      "title": "OpenAI HealthBench",
+      "url": "https://openai.com/index/healthbench/",
+      "section": "全景指南",
+      "domain": "openai.com"
+    },
+    {
+      "title": "Epoch 条目",
+      "url": "https://epoch.ai/benchmarks/apex-agents",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "官方榜",
+      "url": "https://www.mercor.space/apex/apex-agents-leaderboard/",
+      "section": "全景指南",
+      "domain": "mercor.space"
+    },
+    {
+      "title": "OpenAI MLE-bench",
+      "url": "https://github.com/openai/mle-bench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "OpenAI PaperBench",
+      "url": "https://github.com/openai/preparedness/tree/main/project/paperbench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Meta FAIR AIRS-Bench",
+      "url": "https://github.com/facebookresearch/airs-bench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "OpenAI BrowseComp",
+      "url": "https://openai.com/index/browsecomp/",
+      "section": "全景指南",
+      "domain": "openai.com"
+    },
+    {
+      "title": "METR Time Horizons",
+      "url": "https://metr.org/time-horizons/",
+      "section": "全景指南",
+      "domain": "metr.org"
+    },
+    {
+      "title": "Epoch 条目",
+      "url": "https://epoch.ai/benchmarks/metr-time-horizons",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "Inference Results",
+      "url": "https://docs.mlcommons.org/inference_results_v5.0/top_results/",
+      "section": "全景指南",
+      "domain": "docs.mlcommons.org"
+    },
+    {
+      "title": "AILuminate",
+      "url": "https://mlcommons.org/benchmarks/ailuminate/",
+      "section": "全景指南",
+      "domain": "mlcommons.org"
+    },
+    {
+      "title": "Safety",
+      "url": "https://mlcommons.org/ailuminate/safety/",
+      "section": "全景指南",
+      "domain": "mlcommons.org"
+    },
+    {
+      "title": "modelbench",
+      "url": "https://github.com/mlcommons/modelbench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Scale AudioMultiChallenge",
+      "url": "https://labs.scale.com/leaderboard/audiomc",
+      "section": "全景指南",
+      "domain": "labs.scale.com"
+    },
+    {
+      "title": "VoiceBench",
+      "url": "https://github.com/MatthewCYM/VoiceBench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Stanford BEHAVIOR",
+      "url": "https://behavior.stanford.edu/",
+      "section": "全景指南",
+      "domain": "behavior.stanford.edu"
+    },
+    {
+      "title": "代码",
+      "url": "https://github.com/StanfordVL/BEHAVIOR-1K",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "项目",
+      "url": "https://robocasa.ai/",
+      "section": "全景指南",
+      "domain": "robocasa.ai"
+    },
+    {
+      "title": "榜单",
+      "url": "https://robocasa.ai/leaderboard.html",
+      "section": "全景指南",
+      "domain": "robocasa.ai"
+    },
+    {
+      "title": "BioASQ",
+      "url": "https://bioasq.org/home",
+      "section": "全景指南",
+      "domain": "bioasq.org"
+    },
+    {
+      "title": "2026 Challenges",
+      "url": "https://bioasq.org/participate/challenges",
+      "section": "全景指南",
+      "domain": "bioasq.org"
+    },
+    {
+      "title": "RewardBench",
+      "url": "https://github.com/allenai/reward-bench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "AlpacaEval 2.0",
+      "url": "https://github.com/tatsu-lab/alpaca_eval",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "OCRBench v2",
+      "url": "https://99franklin.github.io/ocrbench_v2/",
+      "section": "全景指南",
+      "domain": "99franklin.github.io"
+    },
+    {
+      "title": "SUPERB",
+      "url": "https://superbbenchmark.github.io/",
+      "section": "全景指南",
+      "domain": "superbbenchmark.github.io"
+    },
+    {
+      "title": "ForecastBench",
+      "url": "https://forecastbench.org/",
+      "section": "全景指南",
+      "domain": "forecastbench.org"
+    },
+    {
+      "title": "BRIGHT",
+      "url": "https://arxiv.org/abs/2407.12883",
+      "section": "全景指南",
+      "domain": "arxiv.org"
+    },
+    {
+      "title": "CRAG",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/1435d2d0fca85a84d83ddcb754f58c29-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "section": "全景指南",
+      "domain": "proceedings.neurips.cc"
+    },
+    {
+      "title": "METR RE-Bench",
+      "url": "https://github.com/METR/RE-Bench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "TUA-Bench",
+      "url": "https://github.com/facebookresearch/TUA-Bench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "ManiSkill",
+      "url": "https://www.maniskill.ai/",
+      "section": "全景指南",
+      "domain": "maniskill.ai"
+    },
+    {
+      "title": "Artificial Analysis Models",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "section": "全景指南",
+      "domain": "artificialanalysis.ai"
+    },
+    {
+      "title": "Vals Index",
+      "url": "https://www.vals.ai/benchmarks/vals_index",
+      "section": "全景指南",
+      "domain": "vals.ai"
+    },
+    {
+      "title": "EQ-Bench 4 官方数据文件",
+      "url": "https://eqbench.com/eqbench4/eqbench4_data.js?v=20260725-neighbours",
+      "section": "全景指南",
+      "domain": "eqbench.com"
+    },
+    {
+      "title": "SWE-bench 官方 leaderboard 数据",
+      "url": "https://github.com/SWE-bench/swe-bench.github.io/blob/master/data/leaderboards.json",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "方法说明",
+      "url": "https://swe-rebench.com/about",
+      "section": "全景指南",
+      "domain": "swe-rebench.com"
+    },
+    {
+      "title": "官方 Hard 结果 JSON",
+      "url": "https://bigcode-bench.github.io/results-hard.json",
+      "section": "全景指南",
+      "domain": "bigcode-bench.github.io"
+    },
+    {
+      "title": "官方 Polyglot 数据",
+      "url": "https://github.com/Aider-AI/aider/blob/main/aider/website/_data/polyglot_leaderboard.yml",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "SciCode 官方仓库",
+      "url": "https://github.com/scicode-bench/SciCode",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "OpenAI MLE-bench",
+      "url": "https://github.com/openai/mle-bench/",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Epoch AI GPQA Diamond",
+      "url": "https://epoch.ai/benchmarks/gpqa-diamond",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "Epoch 数据使用说明",
+      "url": "https://epoch.ai/benchmarks/use-this-data",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "官方 Benchmark Data ZIP",
+      "url": "https://epoch.ai/data/benchmark_data.zip",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "Scale Labs HLE leaderboard",
+      "url": "https://labs.scale.com/leaderboard/humanitys_last_exam",
+      "section": "全景指南",
+      "domain": "labs.scale.com"
+    },
+    {
+      "title": "Epoch AI FrontierMath Tier 4 v2",
+      "url": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "OpenAI SimpleQA",
+      "url": "https://openai.com/index/introducing-simpleqa/",
+      "section": "全景指南",
+      "domain": "openai.com"
+    },
+    {
+      "title": "官方 simple-evals 实现",
+      "url": "https://github.com/openai/simple-evals/blob/main/simpleqa_eval.py",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "官方 CSV",
+      "url": "https://gorilla.cs.berkeley.edu/data_overall.csv",
+      "section": "全景指南",
+      "domain": "gorilla.cs.berkeley.edu"
+    },
+    {
+      "title": "official-results.json",
+      "url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-opus48-batched-v2",
+      "section": "全景指南",
+      "domain": "osworld-v2.xlang.ai"
+    },
+    {
+      "title": "ToolBench ToolEval",
+      "url": "https://github.com/OpenBMB/ToolBench/blob/master/docs/index.html",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "官方 CSV",
+      "url": "https://raw.githubusercontent.com/OpenBMB/ToolBench/master/toolbench/tooleval/results/leaderboard%23%23%23default_evalset%23%23%23tooleval_gpt-3.5-turbo_normalized%23%23%23ChatGPT-DFSDT.csv",
+      "section": "全景指南",
+      "domain": "raw.githubusercontent.com"
+    },
+    {
+      "title": "Mercor APEX",
+      "url": "https://www.mercor.com/apex/",
+      "section": "全景指南",
+      "domain": "mercor.com"
+    },
+    {
+      "title": "APEX-Agents paper",
+      "url": "https://arxiv.org/abs/2601.14242",
+      "section": "全景指南",
+      "domain": "arxiv.org"
+    },
+    {
+      "title": "Arena Vision Overall",
+      "url": "https://arena.ai/leaderboard/vision/overall",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "Artificial Analysis Text-to-Video",
+      "url": "https://artificialanalysis.ai/embed/text-to-video-leaderboard/leaderboard/text-to-video",
+      "section": "全景指南",
+      "domain": "artificialanalysis.ai"
+    },
+    {
+      "title": "API Reference",
+      "url": "https://artificialanalysis.ai/api-reference/",
+      "section": "全景指南",
+      "domain": "artificialanalysis.ai"
+    },
+    {
+      "title": "MMMU 官方数据",
+      "url": "https://mmmu-benchmark.github.io/leaderboard_data.json",
+      "section": "全景指南",
+      "domain": "mmmu-benchmark.github.io"
+    },
+    {
+      "title": "MMMU 官方仓库",
+      "url": "https://github.com/MMMU-Benchmark/MMMU",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "官方 CSV",
+      "url": "https://raw.githubusercontent.com/LiveBench/new-livebench/main/public/table_2026_06_25.csv",
+      "section": "全景指南",
+      "domain": "raw.githubusercontent.com"
+    },
+    {
+      "title": "Epoch ECI",
+      "url": "https://epoch.ai/eci",
+      "section": "全景指南",
+      "domain": "epoch.ai"
+    },
+    {
+      "title": "MultiChallenge",
+      "url": "https://labs.scale.com/leaderboard/multichallenge",
+      "section": "全景指南",
+      "domain": "labs.scale.com"
+    },
+    {
+      "title": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings?view=week",
+      "section": "全景指南",
+      "domain": "openrouter.ai"
+    },
+    {
+      "title": "Models API 文档",
+      "url": "https://openrouter.ai/docs/guides/overview/models",
+      "section": "全景指南",
+      "domain": "openrouter.ai"
+    },
+    {
+      "title": "MLPerf Inference Datacenter",
+      "url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+      "section": "全景指南",
+      "domain": "mlcommons.org"
+    },
+    {
+      "title": "MLPerf Inference v5.0 results",
+      "url": "https://mlcommons.org/2025/04/mlperf-inference-v5-0-results/",
+      "section": "全景指南",
+      "domain": "mlcommons.org"
+    },
+    {
+      "title": "官方 Space",
+      "url": "https://huggingface.co/spaces/livecodebench/leaderboard",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "官方仓库",
+      "url": "https://github.com/evalplus/evalplus",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "OpenAI PaperBench",
+      "url": "https://openai.com/index/paperbench/",
+      "section": "全景指南",
+      "domain": "openai.com"
+    },
+    {
+      "title": "TIGER-Lab MMLU-Pro",
+      "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "ARC Prize leaderboard",
+      "url": "https://arcprize.org/leaderboard?hl=en-US",
+      "section": "全景指南",
+      "domain": "arcprize.org"
+    },
+    {
+      "title": "Community leaderboard",
+      "url": "https://arcprize.org/leaderboard/community",
+      "section": "全景指南",
+      "domain": "arcprize.org"
+    },
+    {
+      "title": "官方复现指南",
+      "url": "https://doc.opencompass.org.cn/notes/academic.html",
+      "section": "全景指南",
+      "domain": "doc.opencompass.org.cn"
+    },
+    {
+      "title": "官方 Space",
+      "url": "https://huggingface.co/spaces/opencompass/Compass_Academic_Leaderboard",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "论文",
+      "url": "https://arxiv.org/abs/2311.07911",
+      "section": "全景指南",
+      "domain": "arxiv.org"
+    },
+    {
+      "title": "MCPMark",
+      "url": "https://github.com/eval-sys/mcpmark",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "实验结果",
+      "url": "https://github.com/eval-sys/mcpmark-experiments",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "BrowserGym",
+      "url": "https://github.com/ServiceNow/BrowserGym",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "WebArena",
+      "url": "https://github.com/web-arena-x/webarena",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "WorkArena",
+      "url": "https://www.servicenow.com/workflow/ai/introducing-workarena-benchmark.html",
+      "section": "全景指南",
+      "domain": "servicenow.com"
+    },
+    {
+      "title": "About",
+      "url": "https://hal.cs.princeton.edu/about",
+      "section": "全景指南",
+      "domain": "hal.cs.princeton.edu"
+    },
+    {
+      "title": "METR time horizons",
+      "url": "https://metr.org/time-horizons",
+      "section": "全景指南",
+      "domain": "metr.org"
+    },
+    {
+      "title": "Arena",
+      "url": "https://arena.ai/",
+      "section": "全景指南",
+      "domain": "arena.ai"
+    },
+    {
+      "title": "Image explorer",
+      "url": "https://artificialanalysis.ai/image/explore/style/general-and-photorealistic",
+      "section": "全景指南",
+      "domain": "artificialanalysis.ai"
+    },
+    {
+      "title": "VLMEvalKit",
+      "url": "https://github.com/open-compass/VLMEvalKit",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "leaderboard Space",
+      "url": "https://huggingface.co/spaces/opencompass/MMBench",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "官方仓库",
+      "url": "https://github.com/lupantech/MathVista",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Video-MME v2",
+      "url": "https://github.com/MME-Benchmarks/Video-MME-v2",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "项目榜单",
+      "url": "https://video-mme-v2.netlify.app/",
+      "section": "全景指南",
+      "domain": "video-mme-v2.netlify.app"
+    },
+    {
+      "title": "DPG-Bench 官方 ELLA 仓库",
+      "url": "https://github.com/TencentQQGYLab/ELLA/tree/main/dpg_bench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "API 文档",
+      "url": "https://docs.mteb.org/api/",
+      "section": "全景指南",
+      "domain": "docs.mteb.org"
+    },
+    {
+      "title": "Scale AudioMC",
+      "url": "https://scale.com/leaderboard/audiomc",
+      "section": "全景指南",
+      "domain": "scale.com"
+    },
+    {
+      "title": "HELM Safety",
+      "url": "https://crfm.stanford.edu/helm/safety/latest/",
+      "section": "全景指南",
+      "domain": "crfm.stanford.edu"
+    },
+    {
+      "title": "HELM",
+      "url": "https://github.com/stanford-crfm/helm",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "官方仓库",
+      "url": "https://github.com/JailbreakBench/jailbreakbench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "FACTS Grounding",
+      "url": "https://deepmind.google/discover/blog/facts-grounding-a-new-benchmark-for-evaluating-the-factuality-of-large-language-models/",
+      "section": "全景指南",
+      "domain": "deepmind.google"
+    },
+    {
+      "title": "官方仓库",
+      "url": "https://github.com/HowieHwong/TrustLLM",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "SafetyBench",
+      "url": "https://github.com/thu-coai/SafetyBench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "排行榜入口",
+      "url": "https://llmbench.ai/safety",
+      "section": "全景指南",
+      "domain": "llmbench.ai"
+    },
+    {
+      "title": "AILuminate",
+      "url": "https://mlcommons.org/ailuminate/",
+      "section": "全景指南",
+      "domain": "mlcommons.org"
+    },
+    {
+      "title": "Safety methodology",
+      "url": "https://mlcommons.org/ailuminate/safety-methodology/",
+      "section": "全景指南",
+      "domain": "mlcommons.org"
+    },
+    {
+      "title": "LegalBench",
+      "url": "https://github.com/HazyResearch/legalbench",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "BioASQ",
+      "url": "https://www.bioasq.org/",
+      "section": "全景指南",
+      "domain": "bioasq.org"
+    },
+    {
+      "title": "官方 awards",
+      "url": "https://www.bioasq.org/news/and-bioasq-awards-go",
+      "section": "全景指南",
+      "domain": "bioasq.org"
+    },
+    {
+      "title": "BEHAVIOR challenge",
+      "url": "https://behavior.stanford.edu/challenge/index.html",
+      "section": "全景指南",
+      "domain": "behavior.stanford.edu"
+    },
+    {
+      "title": "官方榜单仓库",
+      "url": "https://github.com/robocasa-benchmark/leaderboard",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Qwen3 官方仓库",
+      "url": "https://github.com/QwenLM/Qwen3",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Gemma 3 模型卡",
+      "url": "https://ai.google.dev/gemma/docs/core/model_card_3",
+      "section": "全景指南",
+      "domain": "ai.google.dev"
+    },
+    {
+      "title": "Gemma 使用条款",
+      "url": "https://ai.google.dev/gemma/terms",
+      "section": "全景指南",
+      "domain": "ai.google.dev"
+    },
+    {
+      "title": "Mistral 模型目录",
+      "url": "https://docs.mistral.ai/models/",
+      "section": "全景指南",
+      "domain": "docs.mistral.ai"
+    },
+    {
+      "title": "官方发布",
+      "url": "https://mistral.ai/news/mistral-small-3-1/",
+      "section": "全景指南",
+      "domain": "mistral.ai"
+    },
+    {
+      "title": "生命周期页",
+      "url": "https://docs.mistral.ai/models/mistral-small-3-1-25-03",
+      "section": "全景指南",
+      "domain": "docs.mistral.ai"
+    },
+    {
+      "title": "GLM 官方仓库",
+      "url": "https://github.com/zai-org/GLM-4.5",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Llama 4 模型卡",
+      "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "Llama 4 许可",
+      "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "使用政策",
+      "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/USE_POLICY.md",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "模型页",
+      "url": "https://developers.openai.com/api/docs/models",
+      "section": "全景指南",
+      "domain": "developers.openai.com"
+    },
+    {
+      "title": "企业隐私",
+      "url": "https://openai.com/enterprise-privacy/",
+      "section": "全景指南",
+      "domain": "openai.com"
+    },
+    {
+      "title": "数据控制",
+      "url": "https://platform.openai.com/docs/models/default-usage-policies-by-endpoint",
+      "section": "全景指南",
+      "domain": "platform.openai.com"
+    },
+    {
+      "title": "价格",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "section": "全景指南",
+      "domain": "platform.claude.com"
+    },
+    {
+      "title": "保留期",
+      "url": "https://privacy.anthropic.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
+      "section": "全景指南",
+      "domain": "privacy.anthropic.com"
+    },
+    {
+      "title": "ZDR 范围",
+      "url": "https://privacy.anthropic.com/en/articles/8956058-i-have-a-zero-data-retention-agreement-with-anthropic-what-products-does-it-apply-to",
+      "section": "全景指南",
+      "domain": "privacy.anthropic.com"
+    },
+    {
+      "title": "条款",
+      "url": "https://ai.google.dev/gemini-api/terms",
+      "section": "全景指南",
+      "domain": "ai.google.dev"
+    },
+    {
+      "title": "ZDR",
+      "url": "https://ai.google.dev/gemini-api/docs/zdr",
+      "section": "全景指南",
+      "domain": "ai.google.dev"
+    },
+    {
+      "title": "价格",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "section": "全景指南",
+      "domain": "ai.google.dev"
+    },
+    {
+      "title": "限额",
+      "url": "https://ai.google.dev/gemini-api/docs/rate-limits",
+      "section": "全景指南",
+      "domain": "ai.google.dev"
+    },
+    {
+      "title": "产品说明",
+      "url": "https://help.aliyun.com/zh/model-studio/what-is-model-studio",
+      "section": "全景指南",
+      "domain": "help.aliyun.com"
+    },
+    {
+      "title": "价格",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "section": "全景指南",
+      "domain": "help.aliyun.com"
+    },
+    {
+      "title": "价格",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing-details-usd",
+      "section": "全景指南",
+      "domain": "api-docs.deepseek.com"
+    },
+    {
+      "title": "隐私政策",
+      "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      "section": "全景指南",
+      "domain": "cdn.deepseek.com"
+    },
+    {
+      "title": "开放平台条款",
+      "url": "https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html",
+      "section": "全景指南",
+      "domain": "cdn.deepseek.com"
+    },
+    {
+      "title": "API 概述",
+      "url": "https://platform.kimi.com/docs/api/overview",
+      "section": "全景指南",
+      "domain": "platform.kimi.com"
+    },
+    {
+      "title": "平台价格",
+      "url": "https://platform.kimi.com/",
+      "section": "全景指南",
+      "domain": "platform.kimi.com"
+    },
+    {
+      "title": "按量计费",
+      "url": "https://platform.minimaxi.com/docs/guides/pricing-paygo",
+      "section": "全景指南",
+      "domain": "platform.minimaxi.com"
+    },
+    {
+      "title": "模型选择/价格",
+      "url": "https://docs.mistral.ai/inference/model-selection-guide",
+      "section": "全景指南",
+      "domain": "docs.mistral.ai"
+    },
+    {
+      "title": "价格",
+      "url": "https://docs.x.ai/developers/pricing",
+      "section": "全景指南",
+      "domain": "docs.x.ai"
+    },
+    {
+      "title": "限额",
+      "url": "https://docs.x.ai/developers/rate-limits",
+      "section": "全景指南",
+      "domain": "docs.x.ai"
+    },
+    {
+      "title": "法律入口",
+      "url": "https://x.ai/legal",
+      "section": "全景指南",
+      "domain": "x.ai"
+    },
+    {
+      "title": "发布说明",
+      "url": "https://z.ai/blog/glm-5.3-flash",
+      "section": "全景指南",
+      "domain": "z.ai"
+    },
+    {
+      "title": "官方模型卡",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "定价",
+      "url": "https://docs.z.ai/guides/overview/pricing",
+      "section": "全景指南",
+      "domain": "docs.z.ai"
+    },
+    {
+      "title": "Model Studio 型号页",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash",
+      "section": "全景指南",
+      "domain": "help.aliyun.com"
+    },
+    {
+      "title": "OpenAI 兼容调用说明",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+      "section": "全景指南",
+      "domain": "help.aliyun.com"
+    },
+    {
+      "title": "官方模型卡",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "官方路线说明",
+      "url": "https://qwen.ai/blog?id=qwen3.8-flash-next",
+      "section": "全景指南",
+      "domain": "qwen.ai"
+    },
+    {
+      "title": "GA 公告",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news260813/",
+      "section": "全景指南",
+      "domain": "api-docs.deepseek.com"
+    },
+    {
+      "title": "定价与能力页",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "section": "全景指南",
+      "domain": "api-docs.deepseek.com"
+    },
+    {
+      "title": "官方模型卡",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "官方发布",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/",
+      "section": "全景指南",
+      "domain": "blog.google"
+    },
+    {
+      "title": "模型规格与价目",
+      "url": "https://ai.google.dev/gemini-api/docs/latest-model",
+      "section": "全景指南",
+      "domain": "ai.google.dev"
+    },
+    {
+      "title": "官方发布",
+      "url": "https://x.ai/news/grok-4-6",
+      "section": "全景指南",
+      "domain": "x.ai"
+    },
+    {
+      "title": "Max 型号页",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-max",
+      "section": "全景指南",
+      "domain": "help.aliyun.com"
+    },
+    {
+      "title": "官方权重模型卡",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "官方更新日志",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "section": "全景指南",
+      "domain": "api-docs.deepseek.com"
+    },
+    {
+      "title": "官方模型卡",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "官方发布",
+      "url": "https://www.anthropic.com/news/claude-opus-5",
+      "section": "全景指南",
+      "domain": "anthropic.com"
+    },
+    {
+      "title": "Moonshot 官方站",
+      "url": "https://www.moonshot.cn/",
+      "section": "全景指南",
+      "domain": "moonshot.cn"
+    },
+    {
+      "title": "Model Studio 模型生命周期",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "section": "全景指南",
+      "domain": "alibabacloud.com"
+    },
+    {
+      "title": "GPT-5.6 发布",
+      "url": "https://openai.com/index/gpt-5-6/",
+      "section": "全景指南",
+      "domain": "openai.com"
+    },
+    {
+      "title": "Sol 预览与价格",
+      "url": "https://openai.com/index/previewing-gpt-5-6-sol/",
+      "section": "全景指南",
+      "domain": "openai.com"
+    },
+    {
+      "title": "官方发布",
+      "url": "https://www.anthropic.com/news/claude-sonnet-5",
+      "section": "全景指南",
+      "domain": "anthropic.com"
+    },
+    {
+      "title": "官方发布",
+      "url": "https://www.minimax.io/blog/minimax-m3",
+      "section": "全景指南",
+      "domain": "minimax.io"
+    },
+    {
+      "title": "官方模型文档",
+      "url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
+      "section": "全景指南",
+      "domain": "docs.mistral.ai"
+    },
+    {
+      "title": "官方更新日志",
+      "url": "https://docs.mistral.ai/resources/changelogs",
+      "section": "全景指南",
+      "domain": "docs.mistral.ai"
+    },
+    {
+      "title": "Qwen3-Embedding-4B",
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-4B",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "Qwen3-Embedding-8B",
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "BGE-M3",
+      "url": "https://huggingface.co/BAAI/bge-m3",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "Qwen3-Reranker-0.6B",
+      "url": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "Qwen3-Reranker-4B",
+      "url": "https://huggingface.co/Qwen/Qwen3-Reranker-4B",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "bge-reranker-v2-m3",
+      "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "Qwen3-VL-Embedding-2B",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-Embedding-2B",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "Qwen3-VL-Reranker-2B",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "Qwen3.8-27B",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "section": "全景指南",
+      "domain": "huggingface.co"
+    },
+    {
+      "title": "Qwen3-VL",
+      "url": "https://github.com/QwenLM/Qwen3-VL",
+      "section": "全景指南",
+      "domain": "github.com"
+    },
+    {
+      "title": "PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "section": "全景指南",
+      "domain": "github.com"
+    }
+  ],
+  "selectionSections": [
+    {
+      "heading": "一句话结论",
+      "text": "不要选一个模型承担所有请求。对多数中文企业项目，稳妥形态是： 1. 私有化基线：以 Qwen 3 的 14B～32B / 30B-A3B 档为第一批 POC；单卡、小型图文任务并行测 Gemma 3 或 Mistral 小型开放权重；重 Agent/代码再加入 GLM Flash/Air。只有吞吐足够高、数据确实不能出域且团队具备多机推理能力，才把 DeepSeek V3、Kimi K2、MiniMax-M2 或大型 GLM 纳入自建集群。 2. 公有 API 基线：设置“便宜主力 + 强模型升级 + 第二供应商灾备”。国内业务优先在同一合规地域测试 Qwen/GLM/Kimi/MiniMax/DeepSeek；国际及复杂 Agent/代码任务测试 OpenAI GPT-5.6 Terra/Sol、Claude"
+    },
+    {
+      "heading": "1. 先按约束选路线，而不是先看“最强模型”",
+      "text": ""
+    },
+    {
+      "heading": "2. 私有化部署：小、中、大三档",
+      "text": "### 2.1 先算清显存：权重只是下限 权重的理论下限约为： `权重显存(GB) ≈ 参数量(B) × 每参数位数 / 8` 实际服务还要增加 KV Cache、激活、量化 scale、CUDA graph、框架工作区和并发余量。下面“生产建议显存”是工程估算，不是厂商保证；通常应是权重下限的约 1.5～2.5 倍，长上下文/高并发会更高。"
+    },
+    {
+      "heading": "3. 公有 API：如何选，而不是“哪家永远第一”",
+      "text": "### 3.1 先做六项门槛审查 1. 数据条款：输入/输出是否默认用于训练；日志保留多久；是否能 ZDR；文件、缓存、搜索、工具调用是否有例外。 2. 地域与跨境：推理在哪个地域；能否指定区域；备份/日志/人工支持是否跨境；合同主体和 DPA 是否匹配项目。 3. 能力契合：中文、结构化输出、函数调用、代码、图文/视频、长上下文、搜索与引用分别测，不用综合分代替。 4. 真实成本：输出 token、推理 token、缓存写/读、长上下文溢价、工具/搜索/文件存储、失败重试全部计入“每个成功任务成本”。 5. 容量：RPM/TPM、并发、批处理、峰值扩容、SLA、429 退避与配额升级；免费层速率不能代表生产。 6. 可替换性：固定内部模型接口，业务代码不写死 provider；保留版本别名、回归集、双供应商降"
+    },
+    {
+      "heading": "4. 哪些结论来自榜单，哪些必须 POC",
+      "text": "榜单用于筛选 3～5 个候选，POC 用于淘汰；许可证、数据协议和预算是上线门槛，三者不能相互替代。"
+    },
+    {
+      "heading": "5. 两周可完成的项目 POC",
+      "text": "### 5.1 测试集 - 200～500 条脱敏真实任务，覆盖普通、长尾、对抗、空答案、超长输入和工具失败。 - 固定评分 rubric；事实类要求引用或可回查证据，Agent 类以最终状态/测试通过为准。 - 公有与私有使用同一业务输入，但记录各自 system prompt、工具说明和模板差异。 ### 5.2 评分建议 高风险领域应提高“事实/风险”和“合规”权重，降低纯速度权重。 ### 5.3 最终决策门 1. 任一硬性合规条款不满足，直接淘汰。 2. 先选满足最低质量线的最便宜方案，不在未达标模型之间比价格。 3. 主力与灾备都通过同一回归集；切换时业务层不改代码。 4. 每月用固定回归集重跑；模型别名更新、价格变化、提示或工具 schema 变化都触发回归。"
+    }
+  ],
+  "updates": [
+    {
+      "slug": "glm-5-3-flash",
+      "name": "GLM-5.3-Flash",
+      "date": "2026-08-26",
+      "vendor": "Z.ai / 智谱",
+      "status": "已发布；官方开放权重与 API 路线",
+      "tags": [
+        "flash",
+        "多模态",
+        "agent",
+        "代码",
+        "开放权重",
+        "私有化候选"
+      ],
+      "summary": "GLM-5 系列首个原生多模态模型；官方称其为 320B 总参数、18B 激活参数，强调代码、浏览器/GUI 闭环、办公文档与金融研究。厂商基准结果仅为官方自报。",
+      "specs": "支持图像加文本输入；`reasoning_effort` 为 low/high/max，默认 max；官方模型卡提供 Transformers、vLLM、SGLang 等入口，许可证标为 MIT。官方材料未给出一个可不加条件转述的统一 API 上下文上限。",
+      "selection": "可作为中文、代码和视觉 Agent 的公有/私有双路线 POC；18B 激活不等于 18B 的显存需求，必须按量化、KV cache、并发和推理框架压测。",
+      "sources": [
+        {
+          "title": "发布说明",
+          "url": "https://z.ai/blog/glm-5.3-flash"
+        },
+        {
+          "title": "官方模型卡",
+          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+        },
+        {
+          "title": "定价",
+          "url": "https://docs.z.ai/guides/overview/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "qwen3-8-flash",
+      "name": "Qwen3.8-Flash（千问3.8 Flash）",
+      "date": "2026-08-26",
+      "vendor": "阿里云 / Qwen",
+      "status": "托管生产型号；日期为 Model Studio 官方页面更新时间，非已确认的首次发布日期",
+      "tags": [
+        "flash",
+        "多模态",
+        "长上下文",
+        "工具调用",
+        "公有API"
+      ],
+      "summary": "正式调用 ID 为 `qwen3.8-flash`，支持图像、文本、视频输入和文本输出，并提供函数调用、结构化输出、联网搜索、上下文缓存与 OpenAI/Anthropic 协议兼容。",
+      "specs": "官方页列出 1,000,000 上下文、131,072 最大输出；北京区域原价为输入 1 元/百万 token、输出 3 元/百万 token、缓存命中输入 0.1 元/百万 token，价格和地区能力均可能变化。",
+      "selection": "高并发的图文/视频理解、工具调用与批处理可优先 A/B；官方未披露其参数，也没有证据表明该托管型号可离线私有部署。",
+      "sources": [
+        {
+          "title": "Model Studio 型号页",
+          "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash"
+        },
+        {
+          "title": "OpenAI 兼容调用说明",
+          "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions"
+        }
+      ]
+    },
+    {
+      "slug": "qwen3-8-flash-next",
+      "name": "Qwen3.8-Flash-Next",
+      "date": "2026-08-26",
+      "vendor": "Qwen / 阿里云",
+      "status": "开放权重 experimental preview；面向 Qwen4 的架构预览",
+      "tags": [
+        "flash",
+        "moe",
+        "多模态",
+        "开放权重",
+        "实验预览",
+        "私有化候选"
+      ],
+      "summary": "该模型是与线上 `qwen3.8-flash` 不同的开放权重预览交付物；官方称正式 Flash 基于 Flash-Next 增加生产特性。模型卡中的 benchmark 是 Qwen 自测，不能作为跨平台排名。",
+      "specs": "125B 主模型、6B 激活，另含 51B n-gram embeddings 与 4B MTP；官方 Hugging Face 页面将整体规模标作 180B。原生 262,144 上下文、可扩展到 1,000,000，支持图像/视频输入与可调 `reasoning_effort`；许可证为 `qwen-community-1.0`。",
+      "selection": "适合有多卡基础设施的架构验证，不宜把 research preview 直接换成生产默认模型；6B 激活也不能用来推断只需 6B 级显存。",
+      "sources": [
+        {
+          "title": "官方模型卡",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+        },
+        {
+          "title": "官方路线说明",
+          "url": "https://qwen.ai/blog?id=qwen3.8-flash-next"
+        }
+      ]
+    },
+    {
+      "slug": "deepseek-v4-pro-0813",
+      "name": "DeepSeek-V4-Pro-0813",
+      "date": "2026-08-13",
+      "vendor": "DeepSeek",
+      "status": "GA；稳定 API 名为 `deepseek-v4-pro`",
+      "tags": [
+        "pro",
+        "推理",
+        "agent",
+        "代码",
+        "长上下文",
+        "开放权重"
+      ],
+      "summary": "DeepSeek V4-Pro 的 0813 版本正式发布，面向复杂推理、Agent 与知识任务；APP、Web 与 API 同步。官方公告中的 Agent 分数受 harness、思考档位和采样条件影响，属于厂商报告。",
+      "specs": "官方模型卡列总参数 1.6T、每 token 激活 49B，Text 模型；1M 上下文、最大输出 384K，提供 low/high/max 思考档位、JSON、工具调用和相关 API 能力；官方权重/模型资产标为 MIT。",
+      "selection": "适合高价值复杂任务的升级池，而非全量默认私有化部署；资源、带宽和运维成本显著高于 Flash，云 API 与 Flash POC 往往更现实。",
+      "sources": [
+        {
+          "title": "GA 公告",
+          "url": "https://api-docs.deepseek.com/zh-cn/news/news260813/"
+        },
+        {
+          "title": "定价与能力页",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+        },
+        {
+          "title": "官方模型卡",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+        }
+      ]
+    },
+    {
+      "slug": "gemini-3-7-flash",
+      "name": "Gemini 3.7 Flash",
+      "date": "2026-08-13",
+      "vendor": "Google",
+      "status": "GA；闭源 API 型号",
+      "tags": [
+        "flash",
+        "多模态",
+        "长上下文",
+        "agent",
+        "公有API"
+      ],
+      "summary": "Google 将其定位为编码、Agent、多步执行和多模态推理的日常主力（workhorse）模型。能力与价格为厂商公开说明，实际地区可用性需单独核验。",
+      "specs": "1M context、64K 最大输出，支持 low/medium/high thinking；沿用 3.6 Flash 的内置工具能力。官方公开促销价至 2026-12-31 为输入 $0.75、输出 $3.75 / 百万 token，之后价格另有标价。",
+      "selection": "长上下文、多模态和成本敏感 Agent 值得纳入同一回归集；闭源，不能作为本地私有化候选。",
+      "sources": [
+        {
+          "title": "官方发布",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/"
+        },
+        {
+          "title": "模型规格与价目",
+          "url": "https://ai.google.dev/gemini-api/docs/latest-model"
+        }
+      ]
+    },
+    {
+      "slug": "grok-4-6",
+      "name": "Grok 4.6",
+      "date": "2026-08-12",
+      "vendor": "xAI",
+      "status": "已发布；闭源 API 型号",
+      "tags": [
+        "agent",
+        "代码",
+        "视觉",
+        "公有API",
+        "长时任务"
+      ],
+      "summary": "xAI 将 Grok 4.6 用于长时 Agent、交互/视觉工作、代码和知识工作；宣传中的综合能力为厂商自报，不能替代独立评测。",
+      "specs": "官方发布页将其提供给 API、Cursor、Grok Build 等生态；起价为输入 $2、输出 $6 / 百万 token，fast 变体价格为两倍。精确上下文和模态矩阵需以实时 API 文档为准。",
+      "selection": "可作为复杂代码和生态集成的公有 API 对照；采购前核验数据驻留、内容政策、网络可达性与失败降级方案。",
+      "sources": [
+        {
+          "title": "官方发布",
+          "url": "https://x.ai/news/grok-4-6"
+        }
+      ]
+    },
+    {
+      "slug": "qwen3-8-max",
+      "name": "Qwen3.8-Max",
+      "date": "2026-08-03",
+      "vendor": "阿里云 / Qwen",
+      "status": "托管旗舰；对应开放权重路线为 Qwen3.8-2.4T-A95B",
+      "tags": [
+        "max",
+        "moe",
+        "代码",
+        "研究",
+        "agent",
+        "公有API"
+      ],
+      "summary": "Qwen 将其定位为代码、办公、研究与长时任务的旗舰路线；厂商页面的能力描述与基准均属于官方披露。该条不把“Qwen3.8-Max”与 Flash 或 Flash-Next 混作同一模型。",
+      "specs": "官方开放权重模型卡列 2.4T 总参数、95B 激活、512 experts（10 routed 加 1 shared），原生 262,144 上下文、可扩展到 1,010,000；该开放权重路线是文本且必须思考。",
+      "selection": "适合高质量 API 的复杂任务升级；2.4T 级本地部署只适用于已有成熟 MoE 集群与稳定利用率的场景，非普通企业第一轮私有化选择。",
+      "sources": [
+        {
+          "title": "Max 型号页",
+          "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-max"
+        },
+        {
+          "title": "官方权重模型卡",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+        }
+      ]
+    },
+    {
+      "slug": "deepseek-v4-flash-0731",
+      "name": "DeepSeek-V4-Flash-0731",
+      "date": "2026-07-31",
+      "vendor": "DeepSeek",
+      "status": "public beta 更新；稳定 API 名为 `deepseek-v4-flash`",
+      "tags": [
+        "flash",
+        "moe",
+        "agent",
+        "代码",
+        "长上下文",
+        "开放权重"
+      ],
+      "summary": "Flash-0731 为 DeepSeek V4 Flash 的重新后训练更新，官方称其结构与 Preview 一致并提升 Agent/代码相关测试。稳定调用名会自动指向最新 Flash，不应把版本名误当成独立可任意拼接的 model ID。",
+      "specs": "官方模型卡为约 284B 总参数、13B 每 token 激活（技术文档正文有 285B 的四舍五入口径）；Text 模型，1M 上下文、384K 最大输出，支持思考档位、JSON、工具调用与 Responses API；模型资产 MIT。",
+      "selection": "适合日常 Agent、代码生成、结构化输出与高并发默认路由；总权重约 284B，不能按 13B 级机器预算私有化硬件。",
+      "sources": [
+        {
+          "title": "官方更新日志",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        },
+        {
+          "title": "官方模型卡",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+        },
+        {
+          "title": "官方定价",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "date": "2026-07-24",
+      "vendor": "Anthropic",
+      "status": "已发布；闭源 API 型号",
+      "tags": [
+        "pro",
+        "agent",
+        "代码",
+        "知识工作",
+        "公有API"
+      ],
+      "summary": "Anthropic 将 Opus 5 定位为复杂代码与知识工作的高端型号，并称在 Opus 4.8 同价位上有提升；这种性能表述为厂商说法。",
+      "specs": "可经 Claude、Claude Code 和 Claude Platform/API 使用，强调长时任务、工具与 Agent 工作流；官方公开价为输入 $5、输出 $25 / 百万 token，精确上下文与功能矩阵按 API 文档变化。",
+      "selection": "仅用于失败代价高、推理和代码难度高的任务升级；常规流量先测低成本的 Sonnet 5，避免以更贵模型覆盖全部请求。",
+      "sources": [
+        {
+          "title": "官方发布",
+          "url": "https://www.anthropic.com/news/claude-opus-5"
+        }
+      ]
+    },
+    {
+      "slug": "kimi-k3",
+      "name": "Kimi K3",
+      "date": "2026-07-16",
+      "vendor": "Moonshot AI",
+      "status": "官方站点展示/可用记录；首次发布日期需以 Moonshot 后续 model card 为准",
+      "tags": [
+        "中文",
+        "长上下文",
+        "agent",
+        "多模态",
+        "公有API"
+      ],
+      "summary": "官方站展示 Kimi K3 作为长程编程、知识工作与深度推理路线；本条日期是官方页面可确认的展示记录，而不是未经核实的首次发布日期。",
+      "specs": "官方资料显示 2.8T、原生多模态和 1M context；Model Studio 的能力记录列文本加图像、函数调用、结构化输出、缓存、动态工具加载，并明确不支持视频。",
+      "selection": "适合中文长文档、研究和 Agent 的 API 对照；2.8T 级不应仅凭名称推断可私有化，先核实权重、许可证、地区与企业数据条款。",
+      "sources": [
+        {
+          "title": "Moonshot 官方站",
+          "url": "https://www.moonshot.cn/"
+        },
+        {
+          "title": "Model Studio 模型生命周期",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        }
+      ]
+    },
+    {
+      "slug": "gpt-5-6-family",
+      "name": "GPT-5.6 Sol / Terra / Luna（8 月更新）",
+      "date": "2026-08-21",
+      "vendor": "OpenAI",
+      "status": "GA 系列的官方价格更新；初始预览 2026-06-26、GA 2026-07-09",
+      "tags": [
+        "旗舰",
+        "平衡",
+        "高吞吐",
+        "agent",
+        "代码",
+        "公有API"
+      ],
+      "summary": "GPT-5.6 系列将 Sol 定位为旗舰、Terra 定位为日常平衡、Luna 定位为高吞吐低成本；2026-08-21 的官方更新说明 Sol 价格下调超过 20%。能力与定位均是厂商公开信息。",
+      "specs": "系列支持 max，复杂任务可用 ultra 多代理；官方初始公开价为 Sol $5/$30、Terra $2.5/$15、Luna $1/$6 / 百万输入/输出 token，当前控制台价格应重新确认。",
+      "selection": "Sol 用于最难端到端交付，Terra 做质量/成本主力，Luna 承担简单高量任务；全部为闭源服务，不作为私有化模型。",
+      "sources": [
+        {
+          "title": "GPT-5.6 发布",
+          "url": "https://openai.com/index/gpt-5-6/"
+        },
+        {
+          "title": "Sol 预览与价格",
+          "url": "https://openai.com/index/previewing-gpt-5-6-sol/"
+        }
+      ]
+    },
+    {
+      "slug": "claude-sonnet-5",
+      "name": "Claude Sonnet 5（8 月价格更新）",
+      "date": "2026-08-10",
+      "vendor": "Anthropic",
+      "status": "已发布型号的官方长期定价更新；首次发布为 2026-06-30",
+      "tags": [
+        "agent",
+        "代码",
+        "工具调用",
+        "公有API",
+        "性价比"
+      ],
+      "summary": "Sonnet 5 是 Anthropic 面向代码、工具、浏览器/终端与专业工作的 Agent 型号；本条日期为官方长期价格更新，不把它误写为首次发布日。",
+      "specs": "官方长期价为输入 $2、输出 $10 / 百万 token；支持 Claude、Claude Code 与 Claude Platform/API，具体上下文与功能按实时 API 文档为准。",
+      "selection": "是公有 Agent 的成本/效果主力候选；与 Opus 5 在相同 tool schema、失败重试和业务验收集上比较，再决定升级阈值。",
+      "sources": [
+        {
+          "title": "官方发布",
+          "url": "https://www.anthropic.com/news/claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "slug": "minimax-m3",
+      "name": "MiniMax M3",
+      "date": "2026-06-01",
+      "vendor": "MiniMax",
+      "status": "已发布；官方称开放权重",
+      "tags": [
+        "多模态",
+        "桌面操作",
+        "agent",
+        "代码",
+        "开放权重",
+        "私有化候选"
+      ],
+      "summary": "MiniMax 将 M3 定位为代码与 Agent 模型，并称其同时具备开放权重、原生多模态和桌面操作能力；上述“首个”表述属于厂商自报。",
+      "specs": "官方发布页写最高 1M context、图像/视频输入及桌面电脑操作能力，覆盖代码、搜索、Office 与金融工作流；API 价格与详细生产可用性需以控制台为准。",
+      "selection": "可纳入私有化多模态/电脑操作 Agent POC；首先隔离桌面权限并实测显存、框架、中文成功率与安全边界，不能只看开放权重标签。",
+      "sources": [
+        {
+          "title": "官方发布",
+          "url": "https://www.minimax.io/blog/minimax-m3"
+        }
+      ]
+    },
+    {
+      "slug": "mistral-medium-3-5",
+      "name": "Mistral Medium 3.5（当前商业主力）",
+      "date": "2026-05-22",
+      "vendor": "Mistral AI",
+      "status": "当前商业主力参考；日期略早于 90 天窗口，因仍为官方近期主力而保留",
+      "tags": [
+        "多模态",
+        "agent",
+        "工具调用",
+        "欧洲",
+        "公有API"
+      ],
+      "summary": "Mistral 将 Medium 3.5 定位于长时任务、同步工具调用和 Agent 编码；它是本次时间窗附近的当前商业主力，而不是在窗口内新发布的型号。",
+      "specs": "官方资料注明多模态、Agent/tool calling 和 API/Le Chat/Studio 路线；模型页标作 Modified MIT，具体许可和部署权利必须阅读模型卡，不能笼统等同于完全自由开源。",
+      "selection": "适合欧洲区域、企业数据主权与代码 Agent 的公有 API 对照；需本地时优先从 Mistral Small/Large 的官方模型卡确认权重、许可和硬件。",
+      "sources": [
+        {
+          "title": "官方模型文档",
+          "url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04"
+        },
+        {
+          "title": "官方更新日志",
+          "url": "https://docs.mistral.ai/resources/changelogs"
+        }
+      ]
+    }
+  ]
+}

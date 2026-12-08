@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const methods = [{ metric: 'Elo', meaning: '由成对偏好结果估计相对强度。适合比较同一竞技场同一时段的偏好，不是正确率。' }, { metric: 'Accuracy', meaning: '固定题集上的正确比例。要核对题集、提示模板、是否污染和答案裁决。' }, { metric: 'Pass@1', meaning: '单次尝试成功的比例。任务环境、工具可用性和超时配置会改变结果。' }, { metric: 'Resolved %', meaning: '软件工程任务最终被验证解决的比例。它描述模型加 Agent 系统，而非裸模型。' }, { metric: 'Latency', meaning: '端到端响应时延。地区、并发、上下文、缓存与流式策略都会影响体验。' }];
+---
+<BaseLayout title="方法论" description="理解 AI 评测指标、可比性边界与引用规则。">
+ <section class="intro"><h1>读懂分数，<br />才配使用分数。</h1><p>评测的价值不在于给出一串数字，而在于让数字的产生条件可追溯、可反驳、可复核。</p></section>
+ <section class="method-grid">{methods.map((item) => <article><h2>{item.metric}</h2><p>{item.meaning}</p></article>)}</section>
+ <section class="protocol"><h2>每次引用都带上四个坐标</h2><div><p><b>赛道</b> 测的是什么任务或能力。</p><p><b>版本</b> 数据集、工具链、配置或模型版本。</p><p><b>快照</b> 动态榜单被读取的日期。</p><p><b>限制</b> 不能从该分数推出什么。</p></div></section>
+ <section class="limitation"><h2>可比性的最低门槛</h2><p>同一榜单内的顺序尚且依赖版本和配置。跨榜合成分数、忽略 Agent 脚手架或用缺失数据补排名，都会制造看似精确的误导。</p><a href="/sources/">核查官方来源</a></section>
+</BaseLayout>
+<style>
+ .intro{padding:68px 0 42px}.intro p{max-width:660px;color:var(--muted);font-size:18px}.method-grid{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.method-grid article{min-height:220px;padding:18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}.method-grid article:nth-child(odd){background:var(--green-soft)}.method-grid h2{font-size:1.4rem;margin:0 0 8px}.method-grid p{font-size:13px;color:var(--muted);margin:0}.protocol{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;padding:76px 0}.protocol h2{margin-top:0}.protocol div{border-top:2px solid var(--ink)}.protocol p{margin:0;padding:13px 0;border-bottom:1px solid var(--line)}.protocol b{font-family:var(--mono);display:inline-block;width:90px;color:var(--orange)}.limitation{padding:32px;border:1px solid var(--ink);max-width:800px}.limitation h2{margin:0}.limitation p{color:var(--muted)}.limitation a{font-weight:700}@media(max-width:900px){.method-grid{grid-template-columns:repeat(2,1fr)}.protocol{grid-template-columns:1fr;gap:16px}}@media(max-width:480px){.method-grid{grid-template-columns:1fr}.protocol{padding:52px 0}}
+</style>

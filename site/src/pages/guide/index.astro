@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="读榜指南" description="先问什么，再选择正确的 AI 评测榜单。">
+  <section class="intro"><h1>先问问题，<br />再找榜单。</h1><p>任何分数脱离测量对象，都不该直接进入选型结论。</p></section>
+  <ol class="question-map"><li><div><h2>用户会偏好哪个回答？</h2><p>看 Arena 一类的人类偏好榜。它适合比较聊天体验，不等于客观正确率。</p><a href="/leaderboards/a1/">查看 LM Arena Text</a></div></li><li><div><h2>固定问题上答得对不对？</h2><p>看 LiveBench、GPQA、MMMU 等准确率基准。确认题集版本、新鲜度和评分定义。</p><a href="/leaderboards/category/%E6%8E%A8%E7%90%86%E4%B8%8E%E7%9F%A5%E8%AF%86/">查推理与知识榜</a></div></li><li><div><h2>能不能完成真实工程任务？</h2><p>看 SWE-bench、Terminal-Bench、OSWorld 等 Agent 任务。模型、脚手架、工具和环境共同构成结果。</p><a href="/leaderboards/category/%E4%BB%A3%E7%A0%81%E4%B8%8E%E5%B7%A5%E7%A8%8B/">查工程榜</a></div></li><li><div><h2>业务中能否上线？</h2><p>公开榜只能形成候选池。数据条款、稳定性、成本和业务成功率必须由项目 POC 验证。</p><a href="/choose/">进入选型手册</a></div></li></ol>
+  <section class="warning"><h2>分数高，不等于适合你。</h2><ul><li>不要把不同指标、不同版本拼成一个总冠军。</li><li>不要把 Agent 系统成绩解释成裸模型成绩。</li><li>不要把动态榜单的今天名次当作长期承诺。</li></ul></section>
+</BaseLayout>
+<style>
+  .intro{padding:68px 0 48px}.intro p{max-width:540px;color:var(--muted);font-size:18px}.question-map{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}.question-map li{display:grid;grid-template-columns:1fr;gap:22px;padding:26px 0;border-bottom:1px solid var(--line)}.question-map h2{font-size:clamp(1.3rem,2.5vw,2rem);margin:0}.question-map p{max-width:700px;color:var(--muted);margin:8px 0}.question-map a{font-size:14px;font-weight:700}.warning{margin:68px 0 0;padding:32px;background:var(--orange-soft);border:1px solid var(--orange)}.warning h2{margin:0 0 12px}.warning ul{margin:0;padding-left:20px}.warning li{margin:5px 0}@media(max-width:600px){.intro{padding:48px 0 30px}.question-map li{gap:10px}}
+</style>

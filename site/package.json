@@ -1,0 +1,22 @@
+{
+  "name": "ai-eval-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-content.mjs",
+    "dev": "npm run sync && astro dev",
+    "prebuild": "npm run sync",
+    "build": "astro build",
+    "build:subpath": "npm run build && node scripts/build-subpath.mjs",
+    "pretypecheck": "npm run sync",
+    "typecheck": "astro check",
+    "check:links": "node scripts/check-links.mjs"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.4",
+    "astro": "^5.15.4",
+    "typescript": "^5.7.3"
+  },
+  "devDependencies": {}
+}

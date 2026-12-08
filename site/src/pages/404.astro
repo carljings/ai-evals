@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="页面未找到" description="AI 评测地图中没有这个页面。">
+  <section class="not-found">
+    <h1>这条证据路径不存在。</h1>
+    <p>链接可能已变化，或页面尚未纳入评测地图。可以回到排行榜搜索项目名称，也可以从来源账本核对官方入口。</p>
+    <div><a href="/leaderboards/">搜索排行榜</a><a href="/sources/">查看来源账本</a><a href="/">返回首页</a></div>
+  </section>
+</BaseLayout>
+<style>
+  .not-found{min-height:65dvh;display:grid;align-content:center;max-width:760px;padding:72px 0}.not-found p{font-size:18px;color:var(--muted);max-width:680px}.not-found div{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px}.not-found a{font-weight:700}
+</style>

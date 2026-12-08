@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LeaderboardTable from '../../../components/LeaderboardTable.astro';
+import raw from '../../../data/atlas.json';
+import type { Atlas, Leaderboard } from '../../../data/types';
+
+const atlas = raw as Atlas;
+const categories = [...new Set(atlas.leaderboards.map((board) => board.category))];
+export function getStaticPaths() {
+  const data = raw as Atlas;
+  return [...new Set(data.leaderboards.map((board) => board.category))].map((category) => ({ params: { category }, props: { category, boards: data.leaderboards.filter((board) => board.category === category), absent: data.noTop20.filter((item) => item.category === category) } }));
+}
+const { category, boards, absent } = Astro.props as { category: string; boards: Leaderboard[]; absent: Atlas['noTop20'] };
+---
+<BaseLayout title={`${category}排行榜`} description={`${category}的可审计官方 Top20 快照与无法形成统一排名的项目说明。`}>
+  <header class="category-head"><a href="/leaderboards/">返回全部排行榜</a><h1>{category}</h1><p>{boards.length} 个可审计赛道，{absent.length} 个项目因版本、指标或公开数据边界不能生成严格统一 Top20。</p></header>
+  <nav class="category-switch" aria-label="切换排行榜类别">{categories.map((item) => <a href={`/leaderboards/category/${encodeURIComponent(item)}/`} aria-current={item === category ? 'page' : undefined}>{item}</a>)}</nav>
+  <div class="boards">{boards.map((board) => <LeaderboardTable board={board} />)}</div>
+  {absent.length > 0 && <section class="absence"><h2>本类别中没有统一 Top20 的项目</h2><ul>{absent.map((item) => <li><strong>{item.title}</strong><p>{item.reason}</p><small>{item.whatToCheck}</small><div>{item.sources.map((source) => <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>)}</div></li>)}</ul></section>}
+</BaseLayout>
+<style>
+  .category-head{padding:52px 0 26px;max-width:820px}.category-head>a{font:700 12px var(--mono)}.category-head h1{margin-top:18px}.category-head p{color:var(--muted);font-size:17px}.category-switch{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:24px}.category-switch a{padding:7px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-size:13px;background:var(--panel)}.category-switch a[aria-current="page"]{background:var(--green);color:var(--panel);border-color:var(--green)}.boards{display:grid;gap:26px;min-width:0}.absence{margin-top:60px;border-top:2px solid var(--ink);padding-top:28px}.absence ul{list-style:none;padding:0;margin:0}.absence li{padding:16px 0;border-bottom:1px solid var(--line)}.absence p,.absence small{display:block;color:var(--muted);margin:5px 0}.absence small{font-family:var(--mono)}.absence li div{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}.absence li a{font-size:12px;font-weight:700}
+</style>

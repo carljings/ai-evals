@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const embedding = [
+  { name: 'Qwen3-Embedding-4B', note: '中文政务默认候选', specs: '4B · 32K · 最高 2560 维 · 100+ 语言', license: 'Apache-2.0', boundary: '固定 query/document 模板、维度与归一化后再建索引。', url: 'https://huggingface.co/Qwen/Qwen3-Embedding-4B' },
+  { name: 'Qwen3-Embedding-0.6B', note: '资源受限基线', specs: '0.6B · 32K · 1024 维 · 100+ 语言', license: 'Apache-2.0', boundary: '适合高并发起步；质量、p95 与每千次 GPU 秒须用真实语料确认。', url: 'https://huggingface.co/Qwen/Qwen3-Embedding-0.6B' },
+  { name: 'Qwen3-Embedding-8B', note: '质量上限对照', specs: '8B · 32K · 最高 4096 维 · 100+ 语言', license: 'Apache-2.0', boundary: '参数量和维度会推高显存、吞吐与索引成本，不等于端到端答案更好。', url: 'https://huggingface.co/Qwen/Qwen3-Embedding-8B' },
+  { name: 'BAAI/bge-m3', note: '成熟混合检索基线', specs: '568M · 8192 · dense 1024 维 · dense/sparse/multi-vector', license: 'MIT', boundary: '适合已有 FlagEmbedding/Milvus 栈；不能把历史榜单名次当当前第一。', url: 'https://huggingface.co/BAAI/bge-m3' },
+  { name: 'Qwen3-VL-Embedding-2B', note: '多模态召回候选', specs: '2B · 32K · 最高 2048 维 · 33 种语言', license: 'Apache-2.0', boundary: '定位是图文/视频检索组件，不是通用视觉问答模型；先与 OCR 文本双路召回对照。', url: 'https://huggingface.co/Qwen/Qwen3-VL-Embedding-2B' },
+];
+const rerank = [
+  { name: 'Qwen3-Reranker-0.6B', note: '默认重排器', specs: '0.6B · 32K · 100+ 语言 · CrossEncoder', license: 'Apache-2.0', boundary: '只对召回 top-N 重排；raw logit 与 sigmoid 概率不能混用。', url: 'https://huggingface.co/Qwen/Qwen3-Reranker-0.6B' },
+  { name: 'Qwen3-Reranker-4B', note: '质量优先候选', specs: '4B · 32K · 自定义 instruction · CrossEncoder', license: 'Apache-2.0', boundary: '官方 C-MTEB-R 75.94 为统一协议下的厂商/作者结果，需现场压测。', url: 'https://huggingface.co/Qwen/Qwen3-Reranker-4B' },
+  { name: 'Qwen3-Reranker-8B', note: '上限对照', specs: '8B · 32K · 100+ 语言 · CrossEncoder', license: 'Apache-2.0', boundary: '官方 C-MTEB-R 高于 4B，但 MTEB-R 低于 4B，不能只按参数量选型。', url: 'https://huggingface.co/Qwen/Qwen3-Reranker-8B' },
+  { name: 'BAAI/bge-reranker-v2-m3', note: '兼容性基线', specs: '约 0.6B · 多语言 · FlagEmbedding/Transformers', license: 'Apache-2.0', boundary: '成熟但较早；分数阈值必须在本项目标注集上单独校准。', url: 'https://huggingface.co/BAAI/bge-reranker-v2-m3' },
+  { name: 'Qwen3-VL-Reranker-2B', note: '多模态重排候选', specs: '2B · 32K · 33 种语言 · 图文/视频候选重排', license: 'Apache-2.0', boundary: '只处理召回 top-N；多模态输入成本和吞吐必须与 OCR 文本重排分开记录。', url: 'https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B' },
+];
+const vision = [
+  { name: 'PaddleOCR / PP-StructureV3', note: '文档入口', specs: 'OCR · 版面 · 表格/图表/公式 · Markdown/DOCX 输出', license: 'PaddlePaddle 生态', boundary: '保留原图、页码、框坐标和 confidence；结构化输出须逐单元格验收。', url: 'https://github.com/PaddlePaddle/PaddleOCR' },
+  { name: 'Qwen3.8-27B', note: '当前私有化多模态基线', specs: '官方 HF 标注 28B · Image-Text-to-Text · 原生视觉语言', license: 'Apache-2.0', boundary: '型号名中的 27B 与页面参数标注需同时记录；量化、显存和国产芯片支持以实际 checkpoint 压测。', url: 'https://huggingface.co/Qwen/Qwen3.8-27B' },
+  { name: 'GLM-5.3-Flash', note: '大规模多卡候选', specs: '320B total · 18B active · 1M · 原生多模态', license: '按模型卡与部署用途复核', boundary: '18B 激活不等于 18B 显存；官方性能数字属于厂商报告，不能替代本地文档集 POC。', url: 'https://huggingface.co/zai-org/GLM-5.3-Flash' },
+  { name: 'Qwen3-VL', note: '主力视觉理解', specs: '图像、文本、视频 · OCR、grounding、长文档理解', license: '按具体 checkpoint 核验', boundary: '官方仓库/模型卡能力不等于目标 checkpoint、芯片或量化版本已适配。', url: 'https://github.com/QwenLM/Qwen3-VL' },
+  { name: 'GLM-4.5V', note: '中文文档/GUI 候选', specs: 'HF 标注 108B · 底座 GLM-4.5-Air 为 106B/12B active', license: 'Apache-2.0', boundary: '本体与底座参数不可混写；显存和国产芯片适配仍须按目标 checkpoint 验证。', url: 'https://huggingface.co/zai-org/GLM-4.5V' },
+  { name: 'MiniCPM-V 4.6', note: '端侧/低显存候选', specs: '约 1.3B backbone · 图像/视频 · 官方量化与多端路线', license: 'Apache-2.0', boundary: '低显存不代表复杂表格可免复核；密集 OCR 建议由 PaddleOCR 兜底。', url: 'https://github.com/OpenBMB/MiniCPM-V' },
+];
+const renderLinks = (url: string) => url;
+---
+<BaseLayout title="专项模型" description="Embedding、Rerank 与视觉/文档理解专项模型的官方核验、私有化建议与项目验收边界。">
+  <header class="intro">
+    <p class="eyebrow">SPECIALIST MODEL LEDGER · 2026-08-28</p>
+    <h1>专项模型，<em>拆开评估。</em></h1>
+    <p class="lead">Embedding 负责全库召回，Rerank 负责候选重排，视觉与文档模型负责解析和理解。下面只记录官方模型卡、仓库或文档可确认的事实；官方自报结果用于筛选，不替代项目 POC。</p>
+  </header>
+
+  <section class="rule-strip" aria-label="阅读边界">
+    <div><b>01</b><span>官方事实</span><small>规格、许可证和接口回链官方页面</small></div>
+    <div><b>02</b><span>厂商自报</span><small>模型卡 benchmark 不等于独立榜单</small></div>
+    <div><b>03</b><span>项目 POC</span><small>质量、延迟、成本和合规现场确认</small></div>
+  </section>
+
+  <section class="model-section" id="embedding">
+    <div class="section-heading"><div><p class="eyebrow">01 / RETRIEVAL</p><h2>Embedding</h2></div><p>把问题和文档编码成向量。换模型、维度、pooling 或归一化策略，就要把索引契约和回归集一起更新。</p></div>
+    <div class="model-grid">{embedding.map((model) => <article class="model-card"><div class="card-top"><span class="tag">{model.note}</span><a href={renderLinks(model.url)} target="_blank" rel="noopener noreferrer" aria-label={`${model.name} 官方模型卡`}>↗</a></div><h3>{model.name}</h3><p class="specs">{model.specs}</p><p>{model.boundary}</p><footer><span>{model.license}</span><span>官方规格</span></footer></article>)}</div>
+  </section>
+
+  <section class="model-section" id="rerank">
+    <div class="section-heading"><div><p class="eyebrow">02 / SECOND STAGE</p><h2>Rerank</h2></div><p>只对固定召回 top-N 做 query-document 重排。不同模型的 raw logit、概率和阈值不可直接横排。</p></div>
+    <div class="model-grid">{rerank.map((model) => <article class="model-card"><div class="card-top"><span class="tag">{model.note}</span><a href={renderLinks(model.url)} target="_blank" rel="noopener noreferrer" aria-label={`${model.name} 官方模型卡`}>↗</a></div><h3>{model.name}</h3><p class="specs">{model.specs}</p><p>{model.boundary}</p><footer><span>{model.license}</span><span>官方规格</span></footer></article>)}</div>
+  </section>
+
+  <section class="model-section" id="vision">
+    <div class="section-heading"><div><p class="eyebrow">03 / MULTIMODAL</p><h2>视觉 / 文档理解</h2></div><p>建议拆成“文档解析 → 视觉复核 → 检索”三层；能理解页面不等于能逐字、逐单元格可靠导出。</p></div>
+    <div class="model-grid">{vision.map((model) => <article class="model-card"><div class="card-top"><span class="tag">{model.note}</span><a href={renderLinks(model.url)} target="_blank" rel="noopener noreferrer" aria-label={`${model.name} 官方来源`}>↗</a></div><h3>{model.name}</h3><p class="specs">{model.specs}</p><p>{model.boundary}</p><footer><span>{model.license}</span><span>官方规格</span></footer></article>)}</div>
+  </section>
+
+  <section class="poc-layout" id="poc">
+    <div><p class="eyebrow">PRIVATE DEPLOYMENT / POC</p><h2>私有化建议</h2><p>先用可运营的组合建立基线，再用质量上限候选做对照。许可、训练数据、敏感信息处理、目标芯片和推理框架，分别由法务、运维和业务负责人确认。</p><div class="route"><b>A</b><span><strong>纯文本知识库</strong>Qwen3-Embedding-4B → top-100 → Qwen3-Reranker-0.6B；以 BGE-M3 + bge-reranker-v2-m3 作成熟基线。</span></div><div class="route"><b>B</b><span><strong>扫描件与图表</strong>PP-StructureV3/PaddleOCR → Qwen3-VL 复核；图文混合检索再评估 Qwen3-VL-Embedding/Reranker。</span></div></div>
+    <div class="acceptance"><h3>上线前验收账本</h3><ul><li><b>质量</b>权限过滤后的 Recall@5/10/20、nDCG@10、MRR@10；OCR 字符/字段/表格结构准确率。</li><li><b>引用</b>页码、区域、OCR token 回链准确率；拒答正确率与无证据率。</li><li><b>工程</b>batch=1/8/32 的 p50/p95、QPS、峰值显存、冷启动、失败重试和量化回归。</li><li><b>成本</b>每千查询 GPU 秒、索引大小、每成功任务成本；固定 checkpoint、Tokenizer、prompt 与 top-k。</li></ul></div>
+  </section>
+  <p class="source-note">本页事实快照：2026-08-28。厂商自报数字和模型卡版本会变化；正式采购前请锁定 commit、推理框架和本单位脱敏金标准。</p>
+</BaseLayout>
+<style>
+  .intro{padding:62px 0 42px;max-width:870px}.eyebrow{font:11px var(--mono);letter-spacing:.12em;color:var(--orange);margin:0 0 12px}.intro h1{margin:0}.intro h1 em{font-style:normal;color:var(--green);text-decoration:underline 5px var(--orange);text-underline-offset:9px}.lead{font-size:18px;color:var(--muted);max-width:790px;margin:24px 0 0}.rule-strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:70px}.rule-strip div{padding:18px 20px;border-right:1px solid var(--line);display:grid;grid-template-columns:32px 1fr;column-gap:10px}.rule-strip div:last-child{border-right:0}.rule-strip b{grid-row:span 2;color:var(--orange);font:12px var(--mono)}.rule-strip span{font-weight:750}.rule-strip small{color:var(--muted);font-size:12px}.model-section{padding:0 0 78px}.section-heading{display:grid;grid-template-columns:minmax(220px,.65fr) 1fr;gap:48px;align-items:end;border-top:2px solid var(--ink);padding:24px 0 18px}.section-heading h2{margin:0;font-size:clamp(2rem,4vw,3.2rem)}.section-heading>p{color:var(--muted);max-width:650px;margin:0}.model-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.model-card{background:var(--panel);border:1px solid var(--line);padding:20px;min-width:0;display:flex;flex-direction:column;min-height:245px}.card-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.card-top a{font:18px var(--mono);text-decoration:none}.tag{font:10px var(--mono);color:var(--orange);border:1px solid var(--orange);padding:3px 6px}.model-card h3{font-size:1.22rem;margin:22px 0 8px;overflow-wrap:anywhere}.model-card p{font-size:13px;color:var(--muted);margin:6px 0}.model-card .specs{font:11px/1.5 var(--mono);color:var(--ink)}.model-card footer{border-top:1px solid var(--line);margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;font:10px var(--mono);color:var(--muted)}.poc-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:58px;padding:42px 0;border-top:2px solid var(--ink)}.poc-layout h2{margin:0 0 14px}.poc-layout>div>p:not(.eyebrow){color:var(--muted)}.route{display:grid;grid-template-columns:32px 1fr;gap:12px;border-top:1px solid var(--line);padding:15px 0}.route>b{font:13px var(--mono);color:var(--orange)}.route span{font-size:14px}.route strong{display:block;margin-bottom:4px}.acceptance{background:var(--green);color:#f7f8f2;padding:26px}.acceptance h3{margin-top:0}.acceptance ul{padding-left:18px;margin-bottom:0}.acceptance li{margin:10px 0;color:#d8e3da;font-size:13px}.acceptance b{color:#fff;font-family:var(--mono);margin-right:6px}.source-note{border-top:1px solid var(--line);padding:18px 0 0;color:var(--muted);font:11px var(--mono)}
+  @media(max-width:900px){.model-grid{grid-template-columns:repeat(2,1fr)}.poc-layout{grid-template-columns:1fr;gap:30px}}
+  @media(max-width:680px){.intro{padding:46px 0 32px}.lead{font-size:16px}.rule-strip{grid-template-columns:1fr;margin-bottom:52px}.rule-strip div{border-right:0;border-bottom:1px solid var(--line)}.rule-strip div:last-child{border-bottom:0}.section-heading{grid-template-columns:1fr;gap:8px}.model-grid{grid-template-columns:1fr}.model-section{padding-bottom:58px}.poc-layout{padding-top:28px}.acceptance{padding:22px 18px}}
+</style>

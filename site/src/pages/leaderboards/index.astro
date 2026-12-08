@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SearchBox from '../../components/SearchBox.astro';
+import LeaderboardTable from '../../components/LeaderboardTable.astro';
+import raw from '../../data/atlas.json';
+import type { Atlas } from '../../data/types';
+const atlas = raw as Atlas;
+const categories = [...new Set(atlas.leaderboards.map((b) => b.category))];
+const selected = '全部';
+const visible = atlas.leaderboards;
+const absentVisible = atlas.noTop20;
+---
+<BaseLayout title="官方排行榜" description="同赛道、同版本、同指标下可核验的 AI 评测 Top20 快照。">
+  <section class="page-intro"><h1>排行榜</h1><p>只展示同一版本、同一赛道、同一指标下可审计的顺序。表内没有跨榜单合成分数。</p><SearchBox compact /> </section>
+  <div class="filter-bar" aria-label="类别筛选"><a href="/leaderboards/" aria-current={selected === '全部' ? 'page' : undefined}>全部 <span>{atlas.leaderboards.length}</span></a>{categories.map((category) => <a href={`/leaderboards/category/${encodeURIComponent(category)}/`}>{category} <span>{atlas.leaderboards.filter((b) => b.category === category).length}</span></a>)}</div>
+  <p id="results" class="result-summary" aria-live="polite" data-result-summary>全部可核验赛道：{visible.length} 个</p>
+  <noscript><p class="no-script">当前显示全部静态内容。可使用浏览器的页内查找定位模型或榜单。</p></noscript>
+  <div class="board-list" data-board-list>{visible.map((board) => <div data-board data-category={board.category} data-search={`${board.title} ${board.category} ${board.metric} ${board.rows.flat().join(' ')}`}><LeaderboardTable board={board} /></div>)}</div>
+  <section class="empty panel" data-no-results hidden><h2>没有匹配的官方赛道</h2><p>尝试搜索模型名称、评测名称或指标，例如 Elo、Pass@1、SWE-bench。</p><button type="button" data-clear>清除筛选</button></section>
+  <section class="absence"><div><h2>为什么有些项目没有 Top20</h2><p>没有完整官方顺序时，宁可保留原因，也不以第三方聚合补位。该清单会和上方检索、类别筛选同步更新。</p></div><ul>{absentVisible.map((item) => <li data-absence data-category={item.category} data-search={`${item.title} ${item.category} ${item.whatToCheck} ${item.reason}`}><strong>{item.title}</strong><span>{item.reason}</span><small>{item.whatToCheck}</small><div class="absence-links">{item.sources.map((source) => <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>)}</div><em>{item.category}</em></li>)}</ul></section>
+</BaseLayout>
+<script>
+  const form = document.querySelector<HTMLFormElement>('.search-box');
+  const input = form?.querySelector<HTMLInputElement>('input[type="search"]');
+  const boards = [...document.querySelectorAll<HTMLElement>('[data-board]')];
+  const absent = [...document.querySelectorAll<HTMLElement>('[data-absence]')];
+  const summary = document.querySelector<HTMLElement>('[data-result-summary]');
+  const empty = document.querySelector<HTMLElement>('[data-no-results]');
+  const apply = () => {
+    const query = (input?.value || '').trim().toLocaleLowerCase();
+    let count = 0;
+    boards.forEach((item) => { const show = (item.dataset.search || '').toLocaleLowerCase().includes(query); item.hidden = !show; if (show) count++; });
+    absent.forEach((item) => { item.hidden = !(item.dataset.search || '').toLocaleLowerCase().includes(query); });
+    if (summary) summary.textContent = `${query ? `“${query}” 的检索结果` : '全部可核验赛道'}：${count} 个`;
+    if (empty) empty.hidden = count !== 0;
+    history.replaceState(null, '', `${location.pathname}${query ? `#q=${encodeURIComponent(query)}` : ''}`);
+  };
+  if (input) input.value = new URLSearchParams(location.hash.slice(1)).get('q') || '';
+  form?.addEventListener('submit', (event) => { event.preventDefault(); apply(); });
+  input?.addEventListener('input', apply);
+  document.querySelector('[data-clear]')?.addEventListener('click', () => { if (input) input.value = ''; apply(); });
+  apply();
+</script>
+<style>
+  .page-intro{padding:56px 0 25px;max-width:750px}.page-intro h1{margin:6px 0 14px}.page-intro>p{color:var(--muted);font-size:17px}.filter-bar{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}.filter-bar a{background:var(--panel);border:1px solid var(--line);padding:7px 10px;border-radius:999px;color:var(--ink);font-size:13px;text-decoration:none}.filter-bar a:hover,.filter-bar a[aria-current="page"]{background:var(--green);border-color:var(--green);color:var(--panel)}.filter-bar span{font:11px var(--mono);opacity:.75}.result-summary,.no-script{font:12px var(--mono);color:var(--muted);margin:16px 0}.board-list,.board-list>[data-board]{min-width:0;max-width:100%}.board-list{display:grid;gap:26px}.empty{margin-top:26px}.empty button{border:1px solid var(--ink);background:var(--panel);color:var(--ink);padding:8px 10px;font-weight:700;cursor:pointer}.absence{margin-top:64px;padding-top:30px;border-top:2px solid var(--ink);display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}.absence p{color:var(--muted)}.absence ul{padding:0;margin:0;list-style:none;border-top:1px solid var(--line)}.absence li{position:relative;padding:14px 125px 14px 0;border-bottom:1px solid var(--line);display:grid;gap:5px}.absence strong{font-size:14px}.absence span,.absence small{font-size:13px;color:var(--muted)}.absence small{font-family:var(--mono)}.absence-links{display:flex;gap:12px;flex-wrap:wrap}.absence-links a{font-size:12px;font-weight:700}.absence em{position:absolute;right:0;top:15px;font:11px var(--mono);color:var(--orange);font-style:normal;text-align:right}@media(max-width:760px){.absence{grid-template-columns:1fr;gap:12px}.absence li{padding-right:0}.absence em{position:static;margin-top:4px}}
+</style>

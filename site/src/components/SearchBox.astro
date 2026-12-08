@@ -1,0 +1,19 @@
+---
+const { compact = false } = Astro.props;
+---
+<form class:list={['search-box', { compact }]} action="/leaderboards/#results" role="search">
+  <label for={`portal-search-${compact ? 'small' : 'main'}`}>搜索榜单、模型或指标</label>
+  <div><input id={`portal-search-${compact ? 'small' : 'main'}`} type="search" placeholder="例如：SWE-bench、Claude、Elo" /><button type="submit">检索</button></div>
+</form>
+<script>
+  if (!location.pathname.startsWith('/leaderboards/')) {
+    document.querySelector<HTMLFormElement>('.search-box')?.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const value = document.querySelector<HTMLInputElement>('.search-box input[type="search"]')?.value.trim() || '';
+      location.href = `/leaderboards/${value ? `#q=${encodeURIComponent(value)}` : ''}`;
+    });
+  }
+</script>
+<style>
+  .search-box{max-width:720px}.search-box label{display:block;font:700 12px var(--mono);letter-spacing:.08em;margin-bottom:8px}.search-box div{display:flex;border:1px solid var(--ink);background:var(--panel);border-radius:10px;overflow:hidden}.search-box input{min-width:0;flex:1;border:0;background:transparent;color:var(--ink);padding:14px 15px;font:16px var(--sans)}.search-box button{border:0;border-left:1px solid var(--ink);background:var(--green);color:var(--panel);padding:0 20px;font:700 14px var(--sans);cursor:pointer}.search-box button:hover{background:var(--orange)}.compact input{padding:10px 12px}.compact button{padding:0 14px}@media(max-width:480px){.search-box button{padding:0 14px}}
+</style>
